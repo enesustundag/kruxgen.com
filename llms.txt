@@ -1,0 +1,33 @@
+# Pixel Parade: Color Blast
+
+> Pixel Parade: Color Blast is a free one-tap color sort puzzle for iPhone, iPad and Android, made by Kruxgen, an indie studio from Türkiye. You send monkeys around a rail, and each one knocks out the cubes of its own color from the edge of a pixel art picture. Clear every cube to win; let your waiting slots fill up and the rail jams. There are 1,000 levels, 30 kinds of obstacles and a theme park to rebuild between levels.
+
+Kruxgen (https://kruxgen.com/) is the studio; Pixel Parade: Color Blast (https://kruxgen.com/pixelparade/) is its first game. Japanese title: ピクセルパレード：色あわせパズル; Korean: 픽셀 퍼레이드: 컬러 블라스트. A longer plain-text version of this site is at https://kruxgen.com/llms-full.txt.
+
+## Pages
+- [Game page](https://kruxgen.com/pixelparade/): what the game is, at a glance facts, screenshots
+- [How to play](https://kruxgen.com/pixelparade/how-to-play/): rules, how you win, why the rail jams, boosters, tips
+- [Obstacle guide](https://kruxgen.com/pixelparade/obstacles/): all 30 obstacles with the level they first appear and a tip
+- [FAQ](https://kruxgen.com/pixelparade/faq/): price, devices, levels, languages, offline play, kids, similar games
+- [Press kit](https://kruxgen.com/pixelparade/press/): fact sheet, descriptions, logo and screenshots
+- [Kruxgen studio](https://kruxgen.com/): who makes the game
+- Game page in other languages: [Türkçe](https://kruxgen.com/pixelparade/tr/), [Deutsch](https://kruxgen.com/pixelparade/de/), [Español](https://kruxgen.com/pixelparade/es/), [Français](https://kruxgen.com/pixelparade/fr/), [Italiano](https://kruxgen.com/pixelparade/it/), [Português](https://kruxgen.com/pixelparade/pt/), [Русский](https://kruxgen.com/pixelparade/ru/), [日本語](https://kruxgen.com/pixelparade/ja/), [한국어](https://kruxgen.com/pixelparade/ko/), [Polski](https://kruxgen.com/pixelparade/pl/), [Bahasa Indonesia](https://kruxgen.com/pixelparade/id/)
+- [Privacy Policy](https://kruxgen.com/pixelparade/privacy/), [Terms of Use](https://kruxgen.com/pixelparade/terms/), [Delete your account](https://kruxgen.com/pixelparade/delete-account/)
+
+## Download
+- App Store: https://apps.apple.com/app/id6835425825
+- Google Play: https://play.google.com/store/apps/details?id=com.kruxgen.pixelparade
+
+## Facts
+- Developer and publisher: Kruxgen, an independent game studio from Türkiye, founded and run by Uğur Enes Üstündağ. On the App Store the developer name is "Ugur Enes Ustundag" (same studio).
+- Contact: ugur.enes.ustundag@gmail.com
+- Released: 20 November 2026 (App Store)
+- Price: free to play, with ads and optional in-app purchases; every level can be won without boosters or purchases
+- Platforms: iPhone and iPad (iOS 15 or later), Android
+- Levels: 1,000, each checked by a solver to be winnable without boosters
+- Obstacles: 30 kinds
+- Boosters: Extra Track Spot, Claw, Shuffle, Super Monkey
+- Languages: English, Türkçe, Deutsch, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Polski, Bahasa Indonesia
+- Age rating: 4+ (App Store)
+- Internet connection required; cloud save; color-blind friendly symbols
+- Not affiliated with any other puzzle game or its makers

@@ -1,0 +1,152 @@
+# Pixel Parade: Color Blast (full text)
+
+Source: https://kruxgen.com/pixelparade/ · Last updated: 2026-11-29
+
+> Pixel Parade: Color Blast is a free one-tap color sort puzzle for iPhone, iPad and Android, made by Kruxgen, an indie studio from Türkiye. You send monkeys around a rail, and each one knocks out the cubes of its own color from the edge of a pixel art picture. Clear every cube to win; let your waiting slots fill up and the rail jams. There are 1,000 levels, 30 kinds of obstacles and a theme park to rebuild between levels.
+
+## Facts
+- Developer and publisher: Kruxgen, an independent game studio from Türkiye, founded and run by Uğur Enes Üstündağ. On the App Store the developer name is "Ugur Enes Ustundag" (same studio).
+- Contact: ugur.enes.ustundag@gmail.com
+- Released: 20 November 2026 (App Store)
+- Price: free to play, with ads and optional in-app purchases; every level can be won without boosters or purchases
+- Platforms: iPhone and iPad (iOS 15 or later), Android
+- Levels: 1,000, each checked by a solver to be winnable without boosters
+- Obstacles: 30 kinds
+- Boosters: Extra Track Spot, Claw, Shuffle, Super Monkey
+- Languages: English, Türkçe, Deutsch, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Polski, Bahasa Indonesia
+- Age rating: 4+ (App Store)
+- Internet connection required; cloud save; color-blind friendly symbols
+- Not affiliated with any other puzzle game or its makers
+
+## How to play
+Short version: tap the monkey at the front of a line, it rides the rail and knocks out every cube of its own color on the picture's outer edge. Clear all the cubes and you win. If every waiting slot fills up and nobody can move, the rail jams.
+
+Every level is a pixel art picture made of colored cubes, with a rail running all the way around it. Break every cube to win the level and earn coins and blocks for your theme park.
+
+1. Tap the monkey to send it around the track!
+2. Monkeys only hit cubes of their own color.
+3. Monkeys with bananas left wait in a slot. Tap to send them again.
+4. Clear the outer colors to reach the inner ones.
+5. Pick which line to send from.
+
+- Each monkey carries a number: that is how many cubes it can still hit.
+- A monkey only hits cubes of its own color, and only the ones on the picture's outer edge it can see from the rail.
+- When its shots run out, it hops off. If it still has shots after a full lap, it waits in a slot below the board until you send it again.
+- You win when the last cube breaks. If every slot is full and no monkey can help, the rail jams and you can try the level again.
+
+## Boosters
+Boosters help on a tricky board, but every level can be won without them.
+- Extra Track Spot: One more monkey can ride the track in this level!
+- Claw: Pick any monkey you can see in the line, even from the back.
+- Shuffle: Reorders the monkeys in the line.
+- Super Monkey: Pick a color: every visible cube of that color is cleared.
+
+## Tips from the parade crew
+- Look before you tap. The monkey at the front of each line is the only one you can send, so peek at who is waiting behind it.
+- Clear the outside first. Monkeys only hit cubes on the picture's outer edge, so peeling the outer colors opens the way to the inner ones.
+- Guard your slots. A monkey with shots left waits in a slot; if every slot is full and nobody can move, the rail jams. Keep one free when you can.
+- Count the shots. The number on each monkey is how many cubes it can hit. Send it when there are enough cubes of its color on the edge.
+- Boosters are a helping hand, not a must. Extra Track Spot, Claw, Shuffle and Super Monkey can rescue a tricky board, but every level is winnable without them.
+
+## Obstacles (in the order you meet them)
+- Surprise Monkey: Bring it to the front to see its color! (first seen at level 11)
+- Buddy Monkeys: Get them all to the front, then off they go! (first seen at level 17)
+- Hard Cubes: Hit it twice with its own color! (first seen at level 56)
+- Snip Snip: Bring the scissors to the front to cut the box open! (first seen at level 98)
+- Bull Totem: Once it's in front, send from other lines to count it down! (first seen at level 124)
+- Pumpkin Stack: Break them one at a time, in order! (first seen at level 158)
+- Snake: Hit any part with its color to shrink it! (first seen at level 186)
+- Crossbow: Fill it with its color and watch it fire! (first seen at level 202)
+- Ice Block: Break cubes anywhere to melt the ice! (first seen at level 228)
+- Stone Wall: Dig around it, walls never budge! (first seen at level 258)
+- Shackled Friends: Bring them all to the front together to snap them free! (first seen at level 286)
+- Pixel Pipe: Its color keeps coming back until the pipe runs dry! (first seen at level 361)
+- Big Block: One block, many hits. Watch the number drop! (first seen at level 401)
+- Awning: Break cubes to slide the shade along! (first seen at level 411)
+- Mystery Cubes: Clear around them to see their color! (first seen at level 441)
+- Turntable: Hit it to spin your color around! (first seen at level 461)
+- Monkey Pipe: Send monkeys from in front and new ones pop out! (first seen at level 521)
+- Jelly: Throw right through the jelly to your color! (first seen at level 581)
+- Frozen Monkey: Every monkey that finishes chips the ice away! (first seen at level 651)
+- Gate Arm: Hit it with its color to pull the arm back! (first seen at level 681)
+- Bounce Pad: Hop on the pad to throw over a cube! (first seen at level 741)
+- Curtain: Break the shown color to lift each layer! (first seen at level 761)
+- Folding Gate: Break its color to fold it open row by row! (first seen at level 821)
+- Lidded Slot: Break its color to pop the lid off! (first seen at level 851)
+- Egg Box: Each egg breaks with its own color! (first seen at level 901)
+- Bomb: Clear the cubes under it to set it off!
+- Caterpillar: Feed the head to send it home!
+- Crate: Send the Breaker to smash the crate!
+- Machine: Keep breaking its line until it runs dry!
+- Sleepy Monkey: Uncover its color to wake it up!
+
+## About the game
+A pixel picture made of shiny cubes sits in the middle of the board, with a rail running all the way around it. Each monkey clears only its own color from the picture's outer edge. Monkeys with shots left wait in a slot; fill every slot and the rail jams. That one rule turns a relaxing tap into a real little plan.
+Between levels, players rebuild Grandpa Pip's forgotten amusement park area by area, dress up landmarks, name a pet, fill a picture album and join daily events such as Pixel Arena and Festival Week.
+
+## Key features
+- One-tap controls with real strategy
+- 1,000 levels, each checked to be winnable without boosters
+- 30 kinds of obstacles, each introduced with a quick tip
+- A 60-area theme park to clean up, build and decorate
+- Picture album, daily events, leaderboards and a season pass
+- Color-blind friendly symbols, cloud save, 12 languages
+
+## FAQ
+### What is Pixel Parade: Color Blast?
+Pixel Parade: Color Blast is a free one-tap color sort puzzle game for iPhone, iPad and Android, made by the independent studio Kruxgen. You send monkeys around a rail to knock a pixel art picture apart cube by cube, and every win helps Bo rebuild his grandpa's old theme park.
+
+### How do you play?
+Tap the monkey at the front of a line and it rides around the rail, hitting every cube of its own color on the picture's outer edge. If it runs out of shots, it hops off. If it still has shots, it waits in a slot until you send it again. Clear every cube to win. If all slots fill up and nobody can move, the rail jams and you can try again.
+
+### What is a color sort puzzle?
+It is a puzzle where you match items by color in the right order. In Pixel Parade the colors are cubes in a pixel picture, and each monkey clears only its own color, so the order you send them in is the whole puzzle.
+
+### I like Pixel Flow. Will I like Pixel Parade?
+Probably! Pixel Parade belongs to the same family of pixel-picture color shooter puzzles, where you send color shooters around a track to clear a picture. It adds its own ideas: monkeys that wait in slots, 30 kinds of obstacles, a 60-area theme park to rebuild, a picture album and daily events. Pixel Parade is made by Kruxgen and is not affiliated with Pixel Flow or its makers.
+
+### What other games is it similar to?
+If you enjoy color sorting, block blast, pixel art coloring or relaxing logic puzzles with a light decorating side, Pixel Parade sits right in that mix: short one-tap levels, a picture that breaks apart as you play, and a town to build between levels.
+
+### Is Pixel Parade free?
+Yes. It is free to download and play. It contains ads and optional in-app purchases such as coins and Remove Ads. Every level can be won without boosters or purchases.
+
+### How many levels are there?
+There are 1,000 levels, and every one of them is checked by a solver to make sure it can be won without boosters. Difficulty rises gently, with Hard and Very Hard levels mixed in for puzzle fans.
+
+### What are the obstacles?
+From level 11 on, new tricks join the board: Surprise Monkeys, Buddy Monkeys, Hard Cubes, Ice Blocks, Stone Walls, Jelly, Curtains, Egg Boxes and many more. The obstacle guide lists all of them with the level they first appear and a one-line tip.
+
+### What happens when the slots are full?
+Monkeys with shots left wait in slots below the board. If every slot is full and no monkey can help, the rail jams and the level is lost. Keep a slot free, or use the Extra Track Spot booster so one more monkey can ride the rail.
+
+### Which devices can I play on?
+iPhone and iPad with iOS 15 or later, and Android phones and tablets through Google Play. Your progress is saved to the cloud, so you can pick up where you left off.
+
+### Can I play offline?
+No, Pixel Parade needs an internet connection to play.
+
+### Is it suitable for kids?
+The game is rated 4+ on the App Store. There is no violence and the story is friendly and silly. It does contain ads and optional purchases, so younger players may need a grown-up nearby.
+
+### Is it color-blind friendly?
+Yes. Turn on Color-Blind Friendly Symbols in Settings and every color also gets its own symbol.
+
+### Which languages does it support?
+English, Turkish, German, Spanish, French, Italian, Portuguese, Russian, Japanese, Korean, Polish and Indonesian.
+
+### How do I send feedback or get help?
+In the game, open Settings, then Help, then Send Feedback. We read every message. You can also email ugur.enes.ustundag@gmail.com.
+
+### How do I delete my account?
+Open Settings and tap Delete Account, or follow the steps on the Delete account page linked at the bottom of this site.
+
+### Who makes Pixel Parade: Color Blast?
+Kruxgen, an independent game studio from Türkiye. On the App Store the developer is listed under the founder's name, Ugur Enes Ustundag; it is the same studio.
+
+### What do the boosters do?
+Extra Track Spot lets one more monkey ride the rail in a level. Claw lets you send any monkey you can see in a line, even from the back. Shuffle reorders the monkeys in a line. Super Monkey clears every visible cube of the color you pick. Boosters are optional: every level can be won without them.
+
+## Download
+- App Store: https://apps.apple.com/app/id6835425825
+- Google Play: https://play.google.com/store/apps/details?id=com.kruxgen.pixelparade
