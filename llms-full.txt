@@ -1,6 +1,6 @@
 # Pixel Parade: Color Blast (full text)
 
-Source: https://kruxgen.com/pixelparade/ · Last updated: 2026-11-29
+Source: https://kruxgen.com/pixelparade/ (single page; this file keeps the long-form guide) · Last updated: 2026-11-29
 
 > Pixel Parade: Color Blast is a free one-tap color sort puzzle for iPhone, iPad and Android, made by Kruxgen, an indie studio from Türkiye. You send monkeys around a rail, and each one knocks out the cubes of its own color from the edge of a pixel art picture. Clear every cube to win; let your waiting slots fill up and the rail jams. There are 1,000 levels, 30 kinds of obstacles and a theme park to rebuild between levels.
 
