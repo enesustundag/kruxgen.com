@@ -2,7 +2,7 @@
 
 Source: https://kruxgen.com/pixelparade/ (single page; this file keeps the long-form guide) · Last updated: 2026-11-29
 
-> Pixel Parade: Color Blast is a free one-tap color sort puzzle for iPhone, iPad and Android, made by Kruxgen, an indie studio from Türkiye. You send monkeys around a rail, and each one knocks out the cubes of its own color from the edge of a pixel art picture. Clear every cube to win; let your waiting slots fill up and the rail jams. There are 1,000 levels, 30 kinds of obstacles and a theme park to rebuild between levels.
+> Pixel Parade: Color Blast is a free one-tap color sort puzzle for iPhone, iPad and Android, made by Kruxgen, an indie studio from Türkiye. You send monkeys around a rail, and each one knocks out the cubes of its own color from the edge of a pixel art picture. Clear every cube to win; let your waiting slots fill up and the rail jams. There are 1,000+ levels and growing, 30 kinds of obstacles and a theme park to rebuild between levels.
 
 ## Facts
 - Developer and publisher: Kruxgen, an independent game studio from Türkiye, founded and run by Uğur Enes Üstündağ. On the App Store the developer name is "Ugur Enes Ustundag" (same studio).
@@ -10,7 +10,7 @@ Source: https://kruxgen.com/pixelparade/ (single page; this file keeps the long-
 - Released: 20 November 2026 (App Store)
 - Price: free to play, with ads and optional in-app purchases; every level can be won without boosters or purchases
 - Platforms: iPhone and iPad (iOS 15 or later), Android
-- Levels: 1,000, each checked by a solver to be winnable without boosters
+- Levels: 1,000+ and growing, each checked by a solver to be winnable without boosters
 - Obstacles: 30 kinds
 - Boosters: Extra Track Spot, Claw, Shuffle, Super Monkey
 - Languages: English, Türkçe, Deutsch, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Polski, Bahasa Indonesia
@@ -86,7 +86,7 @@ Between levels, players rebuild Grandpa Pip's forgotten amusement park area by a
 
 ## Key features
 - One-tap controls with real strategy
-- 1,000 levels, each checked to be winnable without boosters
+- 1,000+ levels and growing, each checked to be winnable without boosters
 - 30 kinds of obstacles, each introduced with a quick tip
 - A 60-area theme park to clean up, build and decorate
 - Picture album, daily events, leaderboards and a season pass
@@ -112,7 +112,7 @@ If you enjoy color sorting, block blast, pixel art coloring or relaxing logic pu
 Yes. It is free to download and play. It contains ads and optional in-app purchases such as coins and Remove Ads. Every level can be won without boosters or purchases.
 
 ### How many levels are there?
-There are 1,000 levels, and every one of them is checked by a solver to make sure it can be won without boosters. Difficulty rises gently, with Hard and Very Hard levels mixed in for puzzle fans.
+There are more than 1,000 levels, with more on the way, and every one of them is checked by a solver to make sure it can be won without boosters. Difficulty rises gently, with Hard and Very Hard levels mixed in for puzzle fans.
 
 ### What are the obstacles?
 From level 11 on, new tricks join the board: Surprise Monkeys, Buddy Monkeys, Hard Cubes, Ice Blocks, Stone Walls, Jelly, Curtains, Egg Boxes and many more. The obstacle guide lists all of them with the level they first appear and a one-line tip.

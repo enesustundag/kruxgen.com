@@ -18,7 +18,7 @@
 - Released: 20 November 2026 (App Store)
 - Price: free to play, with ads and optional in-app purchases; every level can be won without boosters or purchases
 - Platforms: iPhone and iPad (iOS 15 or later), Android
-- Levels: 1,000, each checked by a solver to be winnable without boosters
+- Levels: 1,000+ and growing, each checked by a solver to be winnable without boosters
 - Obstacles: 30 kinds
 - Boosters: Extra Track Spot, Claw, Shuffle, Super Monkey
 - Languages: English, Türkçe, Deutsch, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Polski, Bahasa Indonesia
