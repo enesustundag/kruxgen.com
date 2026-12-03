@@ -1,6 +1,6 @@
 # Kruxgen
 
-> Kruxgen is an independent game studio from Türkiye. Its first game is Pixel Parade: Color Blast.
+> Kruxgen is an independent game studio from Türkiye. Its first game is Pixel Parade: Color Blast. Its second game, Block Parade: Puzzle Blast, is coming soon.
 
 ## Pages
 - [Kruxgen](https://kruxgen.com/): the studio and its games
