@@ -10,7 +10,7 @@
 
 ## Download Pixel Parade: Color Blast
 - App Store: https://apps.apple.com/app/id6835425825
-- Google Play: https://play.google.com/store/apps/details?id=com.kruxgen.pixelparade (coming soon)
+- Google Play: https://play.google.com/store/apps/details?id=com.kruxgen.pixelparade
 
 ## Facts
 - Developer and publisher: Kruxgen, an independent game studio from Türkiye, founded and run by Uğur Enes Üstündağ. On the App Store the developer name is "Ugur Enes Ustundag" (same studio).
