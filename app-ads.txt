@@ -185,3 +185,5 @@ google.com, pub-1682595508078257, RESELLER, f08c47fec0942fa0
 google.com, pub-2923085774557613, RESELLER, f08c47fec0942fa0
 google.com, pub-3990748024667386, RESELLER, f08c47fec0942fa0
 google.com, pub-5060663379040713, RESELLER, f08c47fec0942fa0
+# Liftoff Monetize (Vungle) — publisher Kruxgen, 2026-12-04
+vungle.com, 6b127613de6c05616891b56f, DIRECT, c107d686becd2d77
