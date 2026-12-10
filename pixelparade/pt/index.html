@@ -1,10 +1,134 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<title>Pixel Parade: Color Blast</title>
-<link rel="canonical" href="https://kruxgen.com/pixelparade/">
-<meta http-equiv="refresh" content="0; url=https://kruxgen.com/pixelparade/">
+<html lang="pt">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<script>location.replace("https://kruxgen.com/pixelparade/"+location.hash)</script>
-</head><body style="font-family:system-ui,sans-serif;text-align:center;padding:48px 16px">
-<p>Pixel Parade: Color Blast has moved to <a href="https://kruxgen.com/pixelparade/">https://kruxgen.com/pixelparade/</a>.</p>
-</body></html>
+<title>Pixel Parade: Color Blast: Ordenar cores e criar parque</title>
+<meta name="description" content="Jogo de ordenar cores: detone pixel art e reconstrua um parque de 60 áreas!">
+<link rel="canonical" href="https://kruxgen.com/pixelparade/pt/">
+<link rel="alternate" hreflang="en" href="https://kruxgen.com/pixelparade/">
+<link rel="alternate" hreflang="tr" href="https://kruxgen.com/pixelparade/tr/">
+<link rel="alternate" hreflang="de" href="https://kruxgen.com/pixelparade/de/">
+<link rel="alternate" hreflang="es" href="https://kruxgen.com/pixelparade/es/">
+<link rel="alternate" hreflang="fr" href="https://kruxgen.com/pixelparade/fr/">
+<link rel="alternate" hreflang="it" href="https://kruxgen.com/pixelparade/it/">
+<link rel="alternate" hreflang="pt" href="https://kruxgen.com/pixelparade/pt/">
+<link rel="alternate" hreflang="ru" href="https://kruxgen.com/pixelparade/ru/">
+<link rel="alternate" hreflang="ja" href="https://kruxgen.com/pixelparade/ja/">
+<link rel="alternate" hreflang="ko" href="https://kruxgen.com/pixelparade/ko/">
+<link rel="alternate" hreflang="pl" href="https://kruxgen.com/pixelparade/pl/">
+<link rel="alternate" hreflang="id" href="https://kruxgen.com/pixelparade/id/">
+<link rel="alternate" hreflang="x-default" href="https://kruxgen.com/pixelparade/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#0e162c">
+<meta name="apple-itunes-app" content="app-id=6835425825">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pixel Parade: Color Blast">
+<meta property="og:title" content="Pixel Parade: Color Blast: Ordenar cores e criar parque">
+<meta property="og:description" content="Jogo de ordenar cores: detone pixel art e reconstrua um parque de 60 áreas!">
+<meta property="og:url" content="https://kruxgen.com/pixelparade/pt/">
+<meta property="og:image" content="https://kruxgen.com/pixelparade/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pixel Parade: Color Blast: Ordenar cores e criar parque">
+<meta name="twitter:description" content="Jogo de ordenar cores: detone pixel art e reconstrua um parque de 60 áreas!">
+<meta name="twitter:image" content="https://kruxgen.com/pixelparade/img/og.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/pixelparade/img/icon-180.png">
+<style>
+:root{--bg:#f5f4fa;--card:#fff;--ink:#1c1a2e;--muted:#6b6880;--line:#e5e2ef;--brand:#5a3fd6;--chip:#efeafd}
+@media (prefers-color-scheme:dark){:root{--bg:#121022;--card:#1c1932;--ink:#efedf8;--muted:#a7a3bf;--line:#2e2a48;--brand:#a28dff;--chip:#2a2450}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+a{color:var(--brand)}img,video{max-width:100%;display:block}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+.bar{background:#0e162c}.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:52px}
+.bar .logo{height:22px;width:auto}.bar a.home{display:block}.bar nav a{color:#c9d2ec;text-decoration:none;font-size:.92rem;margin-left:16px}
+.app{display:grid;grid-template-columns:auto 1fr;gap:16px 20px;align-items:center;padding:28px 0 18px}
+.app .icon{width:112px;height:112px;border-radius:26px;box-shadow:0 6px 18px rgba(30,20,80,.18)}
+@media(min-width:720px){.app .icon{width:148px;height:148px;border-radius:34px}}
+.app h1{margin:0;font-size:clamp(1.5rem,4.4vw,2.2rem);line-height:1.15}
+.app .dev{margin:4px 0 0;font-weight:600}.app .dev a{text-decoration:none}
+.app .sub{margin:2px 0 0;color:var(--muted)}
+.app .dl{grid-column:1/-1}
+@media(min-width:720px){.app .dl{grid-column:2}}
+.facts{display:flex;overflow-x:auto;gap:0;margin:6px 0 4px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);scrollbar-width:none}
+.facts::-webkit-scrollbar{display:none}
+.facts div{flex:1 0 auto;min-width:112px;text-align:center;padding:0 14px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts small{display:block;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em}
+.facts b{display:block;font-size:1.15rem;margin-top:2px}.facts span{display:block;color:var(--muted);font-size:.8rem}
+.media{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;padding:16px 2px 14px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.media>*{flex:0 0 auto;width:min(62vw,250px);height:auto;aspect-ratio:9/16;border-radius:18px;scroll-snap-align:start;border:1px solid var(--line);object-fit:cover;background:#000}
+h2{font-size:1.3rem;margin:30px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.desc p{margin:.2em 0 .9em}.desc h3{font-size:1rem;margin:1.2em 0 .3em}.desc ul{margin:0 0 .9em;padding-left:1.2em}
+.desc .clip{max-height:15em;overflow:hidden;position:relative}
+.desc .clip:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4em;background:linear-gradient(transparent,var(--card))}
+.desc input{display:none}.desc input:checked~.clip{max-height:none}.desc input:checked~.clip:after{display:none}
+.desc label{display:inline-block;margin-top:8px;font-weight:700;color:var(--brand);cursor:pointer}
+.desc input:checked~label{display:none}
+.new .ver{color:var(--muted);font-size:.9rem;margin:0 0 6px}
+dl.info{display:grid;grid-template-columns:1fr;margin:0}
+dl.info div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+dl.info div:last-child{border-bottom:0}
+dl.info dt{color:var(--muted)}dl.info dd{margin:0;text-align:right}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:2px 16px;margin:8px 0}
+details summary{cursor:pointer;font-weight:600;padding:12px 0}
+details p{margin:0 0 12px;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:8px}.links a{padding:8px 14px;border-radius:99px;background:var(--chip);text-decoration:none;font-weight:600;font-size:.92rem}
+.cta{text-align:center;margin:40px 0 0}.cta .dl{justify-content:center}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:.9rem}footer a{color:var(--muted)}
+footer .lng{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 14px}footer .lng a{text-decoration:none}footer .lng a[aria-current]{color:var(--ink);font-weight:700}
+
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:8px 18px 8px 14px;border-radius:14px;text-decoration:none;font-weight:700;font-size:1.05rem;line-height:1.1;background:#000;color:#fff;border:1px solid rgba(255,255,255,.28)}
+.btn svg{width:24px;height:24px;flex:0 0 auto}.btn small{display:block;font-size:.68rem;font-weight:500;opacity:.85;letter-spacing:.2px}
+.btn.soon{opacity:.6;cursor:default}
+.dl{display:flex;flex-wrap:wrap;gap:10px}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["VideoGame","MobileApplication"],"@id":"https://kruxgen.com/pixelparade/#game","name":"Pixel Parade: Color Blast","alternateName":["Estoura Pixel: Quebra-Cabeça","Estoura Pixel: Quebra-Cabeças","Explota Pixel: Juego de Lógica","Explota Pixel: Rompecabezas","Letus Piksel: Puzzle Asah Otak","Piksel Bum: Gry Logiczne","Piksel Patlat: Küp Zeka Oyunu","Pixel Boum : Jeu de réflexion","Pixel Knaller: Puzzle Spiel","Pixel Parade: Cube Shooter","Scoppia Pixel: Gioco di Logica","Пиксель Бум: Головоломки","Піксель Бум: Головоломки","ピクセルパレード：ドット絵パズルゲーム","ピクセルパレード：色あわせパズル","像素爆破：方块消除益智游戏","像素爆破：方塊消除益智遊戲","픽셀 퍼레이드: 컬러 블라스트","픽셀 퍼레이드: 컬러 퍼즐 게임","Pixel Parade"],"url":"https://kruxgen.com/pixelparade/","mainEntityOfPage":"https://kruxgen.com/pixelparade/pt/","description":"Pixel Parade: Color Blast is a free one-tap color sort puzzle for iPhone, iPad and Android, made by Kruxgen, an indie studio from Türkiye. You send monkeys around a rail, and each one knocks out the cubes of its own color from the edge of a pixel art picture. Clear every cube to win; let your waiting slots fill up and the rail jams. There are 1,000+ levels and growing, 30 kinds of obstacles and a theme park to rebuild between levels.","inLanguage":["en","tr","de","es","fr","it","pt","ru","ja","ko","pl","id"],"image":"https://kruxgen.com/pixelparade/img/og.jpg","screenshot":[{"@type":"ImageObject","url":"https://kruxgen.com/pixelparade/img/pt/ss-1.webp"},{"@type":"ImageObject","url":"https://kruxgen.com/pixelparade/img/pt/ss-2.webp"},{"@type":"ImageObject","url":"https://kruxgen.com/pixelparade/img/pt/ss-3.webp"},{"@type":"ImageObject","url":"https://kruxgen.com/pixelparade/img/pt/ss-4.webp"},{"@type":"ImageObject","url":"https://kruxgen.com/pixelparade/img/pt/ss-5.webp"},{"@type":"ImageObject","url":"https://kruxgen.com/pixelparade/img/pt/ss-6.webp"},{"@type":"ImageObject","url":"https://kruxgen.com/pixelparade/img/pt/ss-7.webp"}],"genre":["Puzzle","Color sort puzzle","Pixel art","Casual"],"gamePlatform":["iOS","iPadOS","Android"],"operatingSystem":"iOS 15.0 or later, Android","applicationCategory":"GameApplication","applicationSubCategory":"Puzzle","playMode":"SinglePlayer","contentRating":"4+","numberOfPlayers":{"@type":"QuantitativeValue","value":1},"isAccessibleForFree":true,"offers":[{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://apps.apple.com/app/id6835425825"},{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://play.google.com/store/apps/details?id=com.kruxgen.pixelparade"}],"installUrl":"https://apps.apple.com/app/id6835425825","sameAs":["https://apps.apple.com/app/id6835425825","https://www.facebook.com/61596510617456/","https://play.google.com/store/apps/details?id=com.kruxgen.pixelparade"],"author":{"@id":"https://kruxgen.com/#org"},"publisher":{"@id":"https://kruxgen.com/#org"},"creator":{"@id":"https://kruxgen.com/#org"},"datePublished":"2026-11-20","dateModified":"2026-11-29","softwareVersion":"0.9.39","video":{"@type":"VideoObject","name":"Pixel Parade: Color Blast trailer","description":"Pixel Parade: Color Blast trailer","thumbnailUrl":"https://kruxgen.com/pixelparade/media/trailer.webp","contentUrl":"https://kruxgen.com/pixelparade/media/trailer.mp4","uploadDate":"2026-11-18","duration":"PT15S"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://kruxgen.com/pixelparade/pt/#webpage","url":"https://kruxgen.com/pixelparade/pt/","name":"Pixel Parade: Color Blast: Ordenar cores e criar parque","description":"Jogo de ordenar cores: detone pixel art e reconstrua um parque de 60 áreas!","inLanguage":"pt","isPartOf":{"@id":"https://kruxgen.com/#site"},"about":{"@id":"https://kruxgen.com/pixelparade/#game"},"publisher":{"@id":"https://kruxgen.com/#org"},"dateModified":"2026-11-29","primaryImageOfPage":"https://kruxgen.com/pixelparade/img/og.jpg"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"pt","mainEntity":[{"@type":"Question","name":"Pixel Parade: Color Blast é grátis?","acceptedAnswer":{"@type":"Answer","text":"Sim, o jogo é gratuito. Ele mostra anúncios e tem compras opcionais no app, e todas as fases podem ser vencidas sem reforços nem compras."}},{"@type":"Question","name":"Em quais aparelhos dá para jogar?","acceptedAnswer":{"@type":"Answer","text":"Em iPhone e iPad com iOS 15 ou posterior, e em celulares e tablets Android."}},{"@type":"Question","name":"Funciona sem internet?","acceptedAnswer":{"@type":"Answer","text":"É preciso estar conectado à internet. Seu progresso fica salvo na nuvem, então você pode continuar em outro aparelho."}},{"@type":"Question","name":"É indicado para crianças?","acceptedAnswer":{"@type":"Answer","text":"Na App Store a classificação é 4+. Não tem chat nem violência; como há anúncios e compras, é bom ter um adulto por perto dos mais novos."}},{"@type":"Question","name":"Como falo com vocês?","acceptedAnswer":{"@type":"Answer","text":"Escreva para ugur.enes.ustundag@gmail.com ou, no jogo, vá em Ajustes → Ajuda → Dar opinião. Cada mensagem é lida por uma pessoa de verdade."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kruxgen","item":"https://kruxgen.com/pt/"},{"@type":"ListItem","position":2,"name":"Pixel Parade: Color Blast","item":"https://kruxgen.com/pixelparade/pt/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://kruxgen.com/#org","name":"Kruxgen","url":"https://kruxgen.com/","description":"Kruxgen is an independent game studio from Türkiye. Our first game, Pixel Parade: Color Blast, is a free one-tap color sort puzzle for iPhone, iPad and Android.","logo":{"@type":"ImageObject","url":"https://kruxgen.com/pixelparade/img/icon-512.png","width":512,"height":512},"email":"ugur.enes.ustundag@gmail.com","founder":{"@id":"https://kruxgen.com/#founder"},"address":{"@type":"PostalAddress","addressCountry":"TR"},"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"ugur.enes.ustundag@gmail.com","availableLanguage":["English","Turkish"]},"sameAs":["https://www.youtube.com/@kruxgen"],"owns":{"@id":"https://kruxgen.com/pixelparade/#game"}}</script>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="home" href="https://kruxgen.com/pt/" aria-label="Kruxgen"><svg class="logo" role="img" aria-label="Kruxgen" xmlns="http://www.w3.org/2000/svg" viewBox="40.00 28.00 1301.53 316.00">
+<title>kruxgen</title>
+<defs><linearGradient id="g-logo" gradientUnits="userSpaceOnUse" x1="40.00" y1="0" x2="1341.53" y2="0"><stop offset="0.00" stop-color="#245cff"/><stop offset="0.38" stop-color="#10b2f6"/><stop offset="0.66" stop-color="#12d6c4"/><stop offset="1.00" stop-color="#34e47a"/></linearGradient></defs>
+<g fill="none" stroke="url(#g-logo)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M64.00 52.00 L64.00 240.00"/>
+  <path d="M166.00 110.00 L72.00 198.00"/>
+  <path d="M126.52 146.96 L206.53 240.00"/>
+  <path d="M284.53 240.00 L284.53 160.00 A50.00 50.00 0 0 1 334.53 110.00"/>
+  <path d="M412.53 110.00 L412.53 185.00 A55.00 55.00 0 0 0 467.53 240.00 A55.00 55.00 0 0 0 522.53 185.00"/>
+  <path d="M522.53 110.00 L522.53 240.00"/>
+  <path d="M724.03 110.00 L600.53 240.00"/>
+  <path d="M600.53 110.00 L774.90 293.54 A85.00 85.00 0 0 0 921.53 235.00 L921.53 110.00"/>
+  <path d="M921.53 175.00 A65.00 65.00 0 0 1 824.03 231.29 A65.00 65.00 0 0 1 824.03 118.71 A65.00 65.00 0 0 1 921.53 175.00"/>
+  <path d="M999.53 175.00 L1129.53 175.00 A65.00 65.00 0 0 0 1010.64 138.65 A65.00 65.00 0 0 0 1088.88 235.27"/>
+  <path d="M1207.53 110.00 L1207.53 240.00"/>
+  <path d="M1207.53 165.00 A55.00 55.00 0 0 1 1262.53 110.00 A55.00 55.00 0 0 1 1317.53 165.00 L1317.53 240.00"/>
+</g>
+</svg>
+</a><nav><a href="https://kruxgen.com/pt/#games">Jogos</a><a href="https://kruxgen.com/pt/#studio">Sobre</a></nav></div></header>
+<main class="wrap">
+<section class="app">
+<img class="icon" src="/pixelparade/img/icon-512.png" width="512" height="512" alt="Ícone do app Pixel Parade: Color Blast">
+<div><h1>Pixel Parade: Color Blast</h1><p class="dev"><a href="https://kruxgen.com/pt/">Kruxgen</a></p><p class="sub">Ordenar cores e criar parque</p></div>
+<div class="dl"><a class="btn ios" href="https://apps.apple.com/app/id6835425825" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small>Baixar na</small>App Store</span></a><a class="btn play" href="https://play.google.com/store/apps/details?id=com.kruxgen.pixelparade" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#fbbc04" d="m17 8.3-3.6 3.7L17 15.7l4.1-2.3c1.2-.7 1.2-1.9 0-2.6z"/><path fill="#4285f4" d="M13.4 12 3.6 22.2c.4.2.9.2 1.5-.1L17 15.7z"/><path fill="#ea4335" d="M13.4 12 17 8.3 5.1 1.9c-.6-.3-1.1-.3-1.5-.1z"/></svg><span><small>Disponível no</small>Google Play</span></a></div>
+</section>
+<div class="facts"><div><small>Preço</small><b>Grátis</b><span>Compras no app</span></div><div><small>Idade</small><b>4+</b><span>Anos</span></div><div><small>Fases</small><b>1.000+</b><span>E crescendo</span></div><div><small>Parque</small><b>60</b><span>Áreas a refazer</span></div><div><small>Eventos</small><b>Semanais</b><span>Novos toda semana</span></div><div><small>Categoria</small><b>Quebra-cabeça</b><span>Ordenar cores</span></div><div><small>Idiomas</small><b>12</b><span>Inclui português</span></div><div><small>Desenvolvedor</small><b>Kruxgen</b><span>Turquia</span></div></div>
+<div class="media" aria-label="Trailer de Pixel Parade: Color Blast"><video controls muted playsinline preload="none" poster="/pixelparade/media/trailer.webp" aria-label="Trailer de Pixel Parade: Color Blast"><source src="/pixelparade/media/trailer.mp4" type="video/mp4"></video><img src="/pixelparade/img/pt/ss-1.webp" width="540" height="960" loading="lazy" alt="Captura de tela 1 de Pixel Parade: Color Blast"><img src="/pixelparade/img/pt/ss-2.webp" width="540" height="960" loading="lazy" alt="Captura de tela 2 de Pixel Parade: Color Blast"><img src="/pixelparade/img/pt/ss-3.webp" width="540" height="960" loading="lazy" alt="Captura de tela 3 de Pixel Parade: Color Blast"><img src="/pixelparade/img/pt/ss-4.webp" width="540" height="960" loading="lazy" alt="Captura de tela 4 de Pixel Parade: Color Blast"><img src="/pixelparade/img/pt/ss-5.webp" width="540" height="960" loading="lazy" alt="Captura de tela 5 de Pixel Parade: Color Blast"><img src="/pixelparade/img/pt/ss-6.webp" width="540" height="960" loading="lazy" alt="Captura de tela 6 de Pixel Parade: Color Blast"><img src="/pixelparade/img/pt/ss-7.webp" width="540" height="960" loading="lazy" alt="Captura de tela 7 de Pixel Parade: Color Blast"></div>
+<h2>Sobre este jogo</h2>
+<div class="card desc"><input type="checkbox" id="more"><div class="clip"><p>Pixel Parade: Color Blast é um quebra-cabeça de cores de um toque só, com um coração enorme. Mande macacos pelo trilho, desmonte desenhos em pixel art cubo por cubo e ajude o Bo a transformar um parque de diversões esquecido no lugar mais alegre da vila.</p><h3>Como jogar</h3><p>No meio do tabuleiro fica um desenho em pixel art feito de cubos brilhantes, e um trilho dá a volta inteirinha nele. Toque no macaco da frente de uma fila e lá vai ele, acertando cada cubo da sua cor na borda de fora. Acabaram os tiros? Ele desce. Sobraram tiros? Ele espera numa vaga até você mandá-lo de novo. Limpe todos os cubos para vencer, mas deixe uma vaga livre: se todas encherem, o trilho trava!</p><p>Fácil de começar, cheio de manha para dominar. Leia as filas, organize as cores na cabeça e escolha o macaco certo na hora certa. Um jogo de lógica relaxante para desligar e um desafio de verdade quando você quer pensar.</p><h3>Um mundo enorme de níveis, mais de 20 obstáculos</h3><p>Macacos surpresa, Blocos de gelo, Bombas, Cubos trancados, Portões contadores, Lagartas, Carrosséis, Gelatina, Macacos dorminhocos, Caixas de presente e muito mais deixam cada fase diferente. Cada novidade chega com uma dica rápida, e níveis difíceis e muito difíceis esperam pelos verdadeiros fãs de quebra-cabeça.</p><h3>Reconstrua um parque de 60 áreas</h3><p>O parque do Vovô Pip está fechado há anos, e o Sr. Grumble quer um estacionamento no lugar. Não enquanto o Bo estiver por perto! Cada vitória dá blocos, e uma barra na tela de vitória mostra quanto falta para a sua próxima construção.</p><ul><li>60 áreas, da Praça Infantil e do Mercado Doce até a Lagoa Splash e muito além</li><li>Cada área começa abandonada e quebrada: limpe, construa e comemore a Grande Inauguração</li><li>Enfeite os marcos especiais ou traga de volta o charme de antigamente e faça o Vovô Pip sorrir</li><li>Visitantes passeiam, sentam e dançam nos lugares que você termina</li><li>Dê nome ao seu próprio bichinho e encontre bichinhos surpresa escondidos no mato</li><li>A história chama você pelo seu nome</li></ul><h3>Decore com cada evento</h3><ul><li>Semana do festival: vença níveis para ganhar ingressos e escolha enfeites da Noite das lanternas que ficam para sempre</li><li>Os grandes prêmios dos eventos deixam lembranças na sua vila</li><li>Suba no Passe Desfile e veja o Coreto do desfile crescer na praça</li></ul><h3>Novidade todo dia</h3><ul><li>Pixel Arena: suba no placar contra 50 jogadores</li><li>Corrida Desfile contra o Vovô Pip e a turma</li><li>Classificação mensal para o mundo todo e para o seu país</li><li>Sete Maravilhas, Cubos Dourados, Viagem ao Céu, Caça às Gemas e Hora Power</li><li>Sequência Quente, baús semanais, prêmios diários e níveis bônus</li></ul><h3>Colecione todos os desenhos</h3><p>Cada desenho em pixel art que você termina vai para o seu Álbum. Complete página por página e relembre tudo o que você já detonou.</p><h3>Recursos</h3><ul><li>Controle de um toque com estratégia de verdade</li><li>Reforços que dão aquela força: Vaga extra, Garra, Embaralhar e Supermacaco</li><li>Todo nível pode ser resolvido sem reforços</li><li>Visual 3D colorido com cara de brinquedo e música alegre</li><li>Símbolos para daltônicos</li><li>Escolha seu nome, avatar e moldura</li><li>Salvamento na nuvem em todos os aparelhos</li><li>Disponível em 12 idiomas</li></ul><p>Pronto para entrar no desfile? Mande seu primeiro macaco e comece a detonar!</p><p>Contém anúncios e compras opcionais no app. É necessária conexão com a internet.</p></div><label for="more">Ler mais</label></div>
+<h2>Novidades</h2>
+<div class="card new"><p class="ver">Versão 0.9.39 · 8 de dezembro de 2026</p><p>Um começo mais suave!</p><p>Suas primeiras fases agora seguem direto para a próxima, com uma tela mais limpa e uma história que você avança com um toque, no seu ritmo.</p><p>E pequenas correções e ajustes pro desfile continuar rolando.</p><p>Teve uma ideia? Ajustes → Ajuda → Dar opinião. Lemos tudo!</p></div>
+<h2>Informações</h2>
+<div class="card"><dl class="info"><div><dt>Desenvolvedor</dt><dd>Kruxgen</dd></div><div><dt>Categoria</dt><dd>Jogos · Quebra-cabeça</dd></div><div><dt>Preço</dt><dd>Grátis · anúncios e compras opcionais no app</dd></div><div><dt>Compatibilidade</dt><dd>iPhone, iPad (iOS 15 ou posterior), Android</dd></div><div><dt>Idiomas</dt><dd>12 idiomas</dd></div><div><dt>Classificação</dt><dd>4+</dd></div><div><dt>Versão</dt><dd>0.9.39 · 8 de dezembro de 2026</dd></div><div><dt>Internet</dt><dd>Necessária · salvamento na nuvem</dd></div></dl></div>
+<h2>Perguntas</h2>
+<details><summary>Pixel Parade: Color Blast é grátis?</summary><p>Sim, o jogo é gratuito. Ele mostra anúncios e tem compras opcionais no app, e todas as fases podem ser vencidas sem reforços nem compras.</p></details><details><summary>Em quais aparelhos dá para jogar?</summary><p>Em iPhone e iPad com iOS 15 ou posterior, e em celulares e tablets Android.</p></details><details><summary>Funciona sem internet?</summary><p>É preciso estar conectado à internet. Seu progresso fica salvo na nuvem, então você pode continuar em outro aparelho.</p></details><details><summary>É indicado para crianças?</summary><p>Na App Store a classificação é 4+. Não tem chat nem violência; como há anúncios e compras, é bom ter um adulto por perto dos mais novos.</p></details><details><summary>Como falo com vocês?</summary><p>Escreva para ugur.enes.ustundag@gmail.com ou, no jogo, vá em Ajustes → Ajuda → Dar opinião. Cada mensagem é lida por uma pessoa de verdade.</p></details>
+<h2>Privacidade e suporte</h2>
+<div class="links"><a href="/pixelparade/privacy/">Política de Privacidade</a><a href="/pixelparade/terms/">Termos de Uso</a><a href="/pixelparade/delete-account/">Excluir sua conta</a><a href="mailto:ugur.enes.ustundag@gmail.com">Contato</a></div>
+<section class="cta"><h2>Pronto para entrar no desfile?</h2><div class="dl"><a class="btn ios" href="https://apps.apple.com/app/id6835425825" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small>Baixar na</small>App Store</span></a><a class="btn play" href="https://play.google.com/store/apps/details?id=com.kruxgen.pixelparade" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#fbbc04" d="m17 8.3-3.6 3.7L17 15.7l4.1-2.3c1.2-.7 1.2-1.9 0-2.6z"/><path fill="#4285f4" d="M13.4 12 3.6 22.2c.4.2.9.2 1.5-.1L17 15.7z"/><path fill="#ea4335" d="M13.4 12 17 8.3 5.1 1.9c-.6-.3-1.1-.3-1.5-.1z"/></svg><span><small>Disponível no</small>Google Play</span></a></div></section>
+</main>
+<footer><div class="wrap"><nav class="lng" aria-label="Idioma"><a href="https://kruxgen.com/pixelparade/" hreflang="en" lang="en">English</a><a href="https://kruxgen.com/pixelparade/tr/" hreflang="tr" lang="tr">Türkçe</a><a href="https://kruxgen.com/pixelparade/de/" hreflang="de" lang="de">Deutsch</a><a href="https://kruxgen.com/pixelparade/es/" hreflang="es" lang="es">Español</a><a href="https://kruxgen.com/pixelparade/fr/" hreflang="fr" lang="fr">Français</a><a href="https://kruxgen.com/pixelparade/it/" hreflang="it" lang="it">Italiano</a><a href="https://kruxgen.com/pixelparade/pt/" hreflang="pt" lang="pt" aria-current="page">Português</a><a href="https://kruxgen.com/pixelparade/ru/" hreflang="ru" lang="ru">Русский</a><a href="https://kruxgen.com/pixelparade/ja/" hreflang="ja" lang="ja">日本語</a><a href="https://kruxgen.com/pixelparade/ko/" hreflang="ko" lang="ko">한국어</a><a href="https://kruxgen.com/pixelparade/pl/" hreflang="pl" lang="pl">Polski</a><a href="https://kruxgen.com/pixelparade/id/" hreflang="id" lang="id">Bahasa Indonesia</a></nav>© 2026 <a href="https://kruxgen.com/pt/">Kruxgen</a> · Pixel Parade: Color Blast</div></footer>
+</body>
+</html>
