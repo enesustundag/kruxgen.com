@@ -150,3 +150,22 @@ Extra Track Spot lets one more monkey ride the rail in a level. Claw lets you se
 ## Download
 - App Store: https://apps.apple.com/app/id6835425825
 - Google Play: https://play.google.com/store/apps/details?id=com.kruxgen.pixelparade
+
+# Block Parade: Puzzle Blast (full text)
+
+Block Parade: Puzzle Blast is a cozy paper-craft block puzzle for iPhone and iPad by Kruxgen, an independent game studio from Türkiye. Drag pieces onto an 8x8 board, fill whole rows or columns to clear them, clear several lines in one move for a combo and keep clearing to grow your streak. Pieces cannot be rotated. Empty the whole board for an All Clear bonus. Page: https://kruxgen.com/blockparade/
+
+## Download Block Parade: Puzzle Blast
+- App Store: https://apps.apple.com/app/id6842864179
+- Google Play: coming soon (com.kruxgen.blockparade)
+
+## Block Parade facts
+- Developer and publisher: Kruxgen (App Store developer name "Ugur Enes Ustundag", same studio)
+- Released: 10 December 2026 (App Store)
+- Price: free to play, with ads and optional in-app purchases (No Ads pack, boosters); every Adventure level can be won without boosters
+- Platforms: iPhone and iPad (iOS 15 or later); Android 8.0 or later coming soon
+- Modes: Classic (endless), Adventure (reveal pictures), Daily Puzzle; Weekly League; World and Country leaderboards
+- No timer; plays offline
+- Languages: English, Türkçe, Deutsch, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Polski, Bahasa Indonesia
+- Age rating: 4+ (App Store)
+- Contact: ugur.enes.ustundag@gmail.com

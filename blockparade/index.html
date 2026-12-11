@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Block Parade: Puzzle Blast · Cozy Block Puzzle by Kruxgen</title>
+<meta name="description" content="Cozy block puzzle: fit pieces, clear lines, chain combos and reveal pictures! Classic, Adventure and a fresh Daily Puzzle every day, for iPhone, iPad and Android.">
+<link rel="canonical" href="https://kruxgen.com/blockparade/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#F4EBDC">
+<meta name="color-scheme" content="light">
+<meta name="apple-itunes-app" content="app-id=6842864179">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kruxgen">
+<meta property="og:title" content="Block Parade: Puzzle Blast">
+<meta property="og:description" content="Fit, clear, pop! A cozy paper-craft block puzzle with combos, hidden pictures and a fresh Daily Puzzle every day.">
+<meta property="og:url" content="https://kruxgen.com/blockparade/">
+<meta property="og:image" content="https://kruxgen.com/blockparade/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Block Parade logo next to a puzzle board showing a COMBO x3">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Block Parade: Puzzle Blast">
+<meta name="twitter:description" content="Fit, clear, pop! A cozy paper-craft block puzzle with combos, hidden pictures and a fresh Daily Puzzle every day.">
+<meta name="twitter:image" content="https://kruxgen.com/blockparade/img/og.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/nunito-black-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Nunito Black";src:url(fonts/nunito-black-latin.woff2) format("woff2");font-weight:900;font-display:swap}
+:root{--paper:#F4EBDC;--card:#FFFAF1;--ink:#7A3A12;--text:#5B3A24;--muted:#8A6A52;--line:#E6D7C0;--accent:#D9822B;--accent-dk:#B8651A;--chip:#F7E3C8}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;
+background-image:radial-gradient(rgba(122,58,18,.035) 1px,transparent 1px);background-size:6px 6px}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--ink);text-underline-offset:3px}
+h1,h2,h3,.display{font-family:"Nunito Black",system-ui,sans-serif;font-weight:900;color:var(--ink);line-height:1.15;letter-spacing:.005em}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:54px}
+.bar .logo{height:22px;width:auto;display:block}
+.bar nav a{color:var(--muted);text-decoration:none;font-size:.92rem;margin-left:16px;font-weight:600}
+.hero{text-align:center;padding:18px 0 8px}
+.hero .brand{width:min(78vw,400px);margin:0 auto;filter:drop-shadow(0 8px 14px rgba(122,58,18,.16))}
+.hero h1{font-size:clamp(1.55rem,5.4vw,2.4rem);margin:14px 0 6px}
+.hero .tag{font-size:clamp(1.02rem,3.6vw,1.22rem);margin:0 auto;max-width:34em;color:var(--text)}
+.hero .meta{display:flex;align-items:center;justify-content:center;gap:10px;margin:14px 0 0;color:var(--muted);font-size:.95rem}
+.hero .meta img{width:44px;height:44px;border-radius:11px;box-shadow:0 3px 8px rgba(122,58,18,.2)}
+.hero .meta a{font-weight:700;text-decoration:none}
+.soon{display:inline-block;margin:18px auto 0;padding:12px 22px;border-radius:999px;background:var(--card);border:2px dashed var(--accent);
+font-family:"Nunito Black",system-ui,sans-serif;font-weight:900;color:var(--ink);font-size:clamp(1rem,3.6vw,1.15rem)}
+.soon small{display:block;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:500;color:var(--muted);font-size:.86rem;margin-top:2px}
+.later{margin:12px 0 0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:.9rem;color:var(--muted)}
+.dl{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:8px 18px 8px 14px;border-radius:14px;text-decoration:none;font-weight:700;font-size:1.05rem;line-height:1.1;background:#1d130c;color:#fff}
+.btn svg{width:24px;height:24px;flex:0 0 auto}.btn small{display:block;font-size:.68rem;font-weight:500;opacity:.85}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 16px;scroll-snap-type:x mandatory;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.shots img{flex:0 0 auto;width:min(60vw,236px);aspect-ratio:9/16;border-radius:20px;scroll-snap-align:center;border:3px solid #fff;box-shadow:0 6px 16px rgba(122,58,18,.16);background:var(--card)}
+@media(min-width:1000px){.shots{justify-content:center;overflow:visible}.shots img{width:176px}}
+section{margin:34px 0 0}
+h2{font-size:clamp(1.35rem,4.6vw,1.75rem);margin:0 0 12px}
+h3{font-size:1.15rem;margin:0 0 6px}
+p{margin:0 0 .8em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px;box-shadow:0 2px 0 var(--line)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px}
+.steps li:before{content:counter(s);flex:0 0 34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--accent);color:#fff;font-family:"Nunito Black",system-ui,sans-serif;font-weight:900;box-shadow:inset 0 -3px 0 rgba(0,0,0,.14)}
+@media(min-width:760px){.steps{grid-template-columns:1fr 1fr}}
+.modes{display:grid;gap:14px}
+@media(min-width:760px){.modes{grid-template-columns:repeat(3,1fr)}}
+.mode{position:relative;padding-top:22px}
+.mode .chip{position:absolute;top:-1px;left:20px;transform:translateY(-50%);background:var(--ink);color:#fff;font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+.mode:nth-child(2) .chip{background:var(--accent-dk)}.mode:nth-child(3) .chip{background:#4E7A3A}
+.league{display:grid;gap:18px;align-items:center}
+@media(min-width:760px){.league{grid-template-columns:1.3fr 1fr}}
+.league img{width:min(100%,260px);margin:0 auto;border-radius:20px;border:3px solid #fff;box-shadow:0 6px 16px rgba(122,58,18,.16)}
+ul.ticks{list-style:none;margin:0;padding:0}
+ul.ticks li{position:relative;padding:5px 0 5px 28px}
+ul.ticks li:before{content:"";position:absolute;left:4px;top:12px;width:12px;height:12px;border-radius:3px;background:var(--accent);transform:rotate(45deg);box-shadow:inset -2px -2px 0 rgba(0,0,0,.12)}
+.feat{display:grid;gap:10px}
+@media(min-width:760px){.feat{grid-template-columns:1fr 1fr}}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:2px 18px;margin:8px 0}
+details summary{cursor:pointer;font-weight:700;color:var(--ink);padding:12px 0}
+details p{color:var(--text)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.links a{padding:9px 15px;border-radius:999px;background:var(--chip);text-decoration:none;font-weight:700;font-size:.93rem}
+.cta{text-align:center;margin-top:44px}
+footer{margin-top:44px;border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:.9rem;text-align:center}
+footer a{color:var(--muted)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["VideoGame","MobileApplication"],"@id":"https://kruxgen.com/blockparade/#game","name":"Block Parade: Puzzle Blast","alternateName":"Block Parade","url":"https://kruxgen.com/blockparade/","mainEntityOfPage":"https://kruxgen.com/blockparade/","description":"Block Parade: Puzzle Blast is a cozy paper-craft block puzzle for iPhone, iPad and Android, made by Kruxgen, an independent game studio from Türkiye. Drag pieces onto an 8x8 board, fill rows and columns to clear them and chain combos for big scores. Play the endless Classic mode, reveal hidden pictures in Adventure, solve one fresh Daily Puzzle every day and climb the Weekly League and the World and Country leaderboards. No timer, plays offline.","inLanguage":["en","tr","de","es","fr","it","pt","ru","ja","ko","pl","id"],"image":"https://kruxgen.com/blockparade/img/og.jpg","thumbnailUrl":"https://kruxgen.com/blockparade/img/icon-256.webp","screenshot":[{"@type":"ImageObject","url":"https://kruxgen.com/blockparade/img/ss-1.webp"},{"@type":"ImageObject","url":"https://kruxgen.com/blockparade/img/ss-2.webp"},{"@type":"ImageObject","url":"https://kruxgen.com/blockparade/img/ss-3.webp"},{"@type":"ImageObject","url":"https://kruxgen.com/blockparade/img/ss-4.webp"},{"@type":"ImageObject","url":"https://kruxgen.com/blockparade/img/ss-5.webp"}],"genre":["Puzzle","Block puzzle","Casual"],"gamePlatform":["iOS","iPadOS","Android"],"operatingSystem":"iOS, Android 8.0 or later","applicationCategory":"GameApplication","applicationSubCategory":"Puzzle","playMode":"SinglePlayer","numberOfPlayers":{"@type":"QuantitativeValue","value":1},"isAccessibleForFree":true,"offers":[{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://apps.apple.com/app/id6842864179"}],"installUrl":"https://apps.apple.com/app/id6842864179","sameAs":["https://apps.apple.com/app/id6842864179"],"author":{"@id":"https://kruxgen.com/#org"},"publisher":{"@id":"https://kruxgen.com/#org"},"creator":{"@id":"https://kruxgen.com/#org"}},{"@type":"FAQPage","@id":"https://kruxgen.com/blockparade/#faq","mainEntity":[{"@type":"Question","name":"How do you play Block Parade: Puzzle Blast?","acceptedAnswer":{"@type":"Answer","text":"Drag pieces onto the 8x8 board. Fill a whole row or column to clear it, clear several lines in one move for a combo and keep clearing move after move to grow your streak. Place all three pieces and a fresh set arrives. Pieces cannot be rotated, so plan ahead and keep space open."}},{"@type":"Question","name":"Can I play Block Parade offline?","acceptedAnswer":{"@type":"Answer","text":"Yes. The whole game plays without an internet connection. Leaderboards, the Weekly League and ads catch up on their own when you are back online."}},{"@type":"Question","name":"Is there a timer?","acceptedAnswer":{"@type":"Answer","text":"No. There is no timer and no rush, so you can think about each move as long as you like."}},{"@type":"Question","name":"Do I need boosters to finish Adventure levels?","acceptedAnswer":{"@type":"Answer","text":"No. Every Adventure level can be beaten without boosters. Bomb, Line Clear and Swap Pieces are there to help when you want them."}},{"@type":"Question","name":"Which devices and languages are supported?","acceptedAnswer":{"@type":"Answer","text":"iPhone, iPad and Android phones and tablets (Android 8.0 or later). The game plays in 12 languages: English, Türkçe, Deutsch, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Polski and Bahasa Indonesia."}},{"@type":"Question","name":"How do I contact the developer?","acceptedAnswer":{"@type":"Answer","text":"Write to ugur.enes.ustundag@gmail.com. A real person at Kruxgen reads every message."}}]}]}</script>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="home" href="https://kruxgen.com/" aria-label="Kruxgen home"><svg class="logo" role="img" aria-label="Kruxgen" xmlns="http://www.w3.org/2000/svg" viewBox="40.00 28.00 1301.53 316.00">
+<title>kruxgen</title>
+<defs><linearGradient id="g-logo" gradientUnits="userSpaceOnUse" x1="40.00" y1="0" x2="1341.53" y2="0"><stop offset="0.00" stop-color="#245cff"/><stop offset="0.38" stop-color="#10b2f6"/><stop offset="0.66" stop-color="#12d6c4"/><stop offset="1.00" stop-color="#34e47a"/></linearGradient></defs>
+<g fill="none" stroke="url(#g-logo)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M64.00 52.00 L64.00 240.00"/>
+  <path d="M166.00 110.00 L72.00 198.00"/>
+  <path d="M126.52 146.96 L206.53 240.00"/>
+  <path d="M284.53 240.00 L284.53 160.00 A50.00 50.00 0 0 1 334.53 110.00"/>
+  <path d="M412.53 110.00 L412.53 185.00 A55.00 55.00 0 0 0 467.53 240.00 A55.00 55.00 0 0 0 522.53 185.00"/>
+  <path d="M522.53 110.00 L522.53 240.00"/>
+  <path d="M724.03 110.00 L600.53 240.00"/>
+  <path d="M600.53 110.00 L774.90 293.54 A85.00 85.00 0 0 0 921.53 235.00 L921.53 110.00"/>
+  <path d="M921.53 175.00 A65.00 65.00 0 0 1 824.03 231.29 A65.00 65.00 0 0 1 824.03 118.71 A65.00 65.00 0 0 1 921.53 175.00"/>
+  <path d="M999.53 175.00 L1129.53 175.00 A65.00 65.00 0 0 0 1010.64 138.65 A65.00 65.00 0 0 0 1088.88 235.27"/>
+  <path d="M1207.53 110.00 L1207.53 240.00"/>
+  <path d="M1207.53 165.00 A55.00 55.00 0 0 1 1262.53 110.00 A55.00 55.00 0 0 1 1317.53 165.00 L1317.53 240.00"/>
+</g>
+</svg></a><nav><a href="#modes">Modes</a><a href="#support">Support</a></nav></div></header>
+<main class="wrap">
+
+<section class="hero" aria-labelledby="title">
+<img class="brand" src="img/logo.webp" width="640" height="281" alt="Block Parade logo" fetchpriority="high">
+<h1 id="title">Block Parade: Puzzle Blast</h1>
+<p class="tag">Fit, clear, pop! Drag colorful paper blocks onto the board, fill a row or a column and watch it burst into a shower of paper confetti.</p>
+<p class="meta"><img src="img/icon-256.webp" width="256" height="256" alt="Block Parade: Puzzle Blast app icon"><span>A cozy block puzzle by <a href="https://kruxgen.com/">Kruxgen</a></span></p>
+
+<div class="dl"><a class="btn ios" href="https://apps.apple.com/app/id6842864179" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small>Download on the</small>App Store</span></a></div>
+<p class="later">Android version coming soon to Google Play</p>
+</section>
+
+<div class="shots" role="region" aria-label="Screenshots" tabindex="0">
+<img src="img/ss-1.webp" width="540" height="960" alt="Fit the blocks, pop the lines: a COMBO x3 bursts on the board in paper confetti">
+<img src="img/ss-2.webp" width="540" height="960" loading="lazy" alt="Every win reveals a picture: a finished Seaside Village picture in Adventure">
+<img src="img/ss-3.webp" width="540" height="960" loading="lazy" alt="A fresh puzzle every day: the Daily Puzzle calendar and this month's trophy">
+<img src="img/ss-4.webp" width="540" height="960" loading="lazy" alt="Wave your flag on the board: the Weekly League with World and Country tabs">
+<img src="img/ss-5.webp" width="540" height="960" loading="lazy" alt="No timer, play anywhere: an Adventure level with gems to collect">
+</div>
+
+<section id="how" aria-labelledby="how-h">
+<h2 id="how-h">How to play</h2>
+<ol class="steps">
+<li><span>Drag a piece onto the board. Place all three and a fresh set arrives.</span></li>
+<li><span>Fill a whole row or column and it pops right off the board.</span></li>
+<li><span>Clear several lines in one move for a combo, and keep clearing move after move to grow your streak.</span></li>
+<li><span>Empty the whole board for a big All Clear bonus. No timer, no rush: think as long as you like.</span></li>
+</ol>
+</section>
+
+<section id="modes" aria-labelledby="modes-h">
+<h2 id="modes-h">Three ways to play</h2>
+<div class="modes">
+<article class="card mode"><span class="chip">Endless</span><h3>Classic</h3><p>The endless high-score run. Plan ahead, keep some space open and chase a New Best.</p></article>
+<article class="card mode"><span class="chip">Pictures</span><h3>Adventure</h3><p>Every win reveals another piece of a hidden picture. Collect gems, reach score goals and take on Hard Levels for extra coins.</p></article>
+<article class="card mode"><span class="chip">Every day</span><h3>Daily Puzzle</h3><p>One fresh board every day, the same for everyone. Solve it to earn a star for your calendar, and collect stars for this month's trophy.</p></article>
+</div>
+</section>
+
+<section id="league" aria-labelledby="league-h">
+<div class="card league">
+<div>
+<h2 id="league-h">Weekly League</h2>
+<p>Every week you join a group of players. Climb your group, earn a promotion and see how high your scores can climb.</p>
+<ul class="ticks">
+<li>World and Country leaderboards: see how you rank at home and around the globe</li>
+<li>Records for today, this week, this month and all time</li>
+<li>Pick your country and avatar, and show your flag next to your name</li>
+<li>Achievements and stats to look back on</li>
+</ul>
+</div>
+<img src="img/ss-4.webp" width="540" height="960" loading="lazy" alt="Weekly League table with player names, flags and scores">
+</div>
+</section>
+
+<section id="features" aria-labelledby="feat-h">
+<h2 id="feat-h">Made to feel good</h2>
+<ul class="ticks feat card">
+<li>Pieces land with a soft snap and lines pop in paper confetti</li>
+<li>A calm paper-craft look that is easy on the eyes</li>
+<li>Fair pieces: the same rules for everyone, every game</li>
+<li>Handy boosters for Adventure: Bomb, Line Clear and Swap Pieces</li>
+<li>Every Adventure level can be beaten without boosters</li>
+<li>Plays offline; leaderboards catch up when you are back online</li>
+<li>Plays in 12 languages</li>
+<li>A quick game on the bus or a long run on the couch</li>
+</ul>
+<p style="margin-top:12px;color:var(--muted);font-size:.92rem">Contains ads and optional in-app purchases.</p>
+</section>
+
+<section id="faq" aria-labelledby="faq-h">
+<h2 id="faq-h">Questions</h2>
+<details><summary>Can I play offline?</summary><p>Yes. The whole game plays without an internet connection. Leaderboards, the Weekly League and ads catch up on their own when you are back online.</p></details>
+<details><summary>Is there a timer?</summary><p>No. There is no timer and no rush, so you can think about each move as long as you like.</p></details>
+<details><summary>Do I need boosters to finish Adventure levels?</summary><p>No. Every Adventure level can be beaten without boosters. Bomb, Line Clear and Swap Pieces are there to help when you want them.</p></details>
+<details><summary>Which devices and languages are supported?</summary><p>iPhone, iPad and Android phones and tablets (Android 8.0 or later). The game plays in 12 languages: English, Türkçe, Deutsch, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Polski and Bahasa Indonesia.</p></details>
+</section>
+
+<section id="support" aria-labelledby="support-h">
+<h2 id="support-h">Help and support</h2>
+<div class="card">
+<p>Stuck on a board, found a bug or have an idea? Write to us at <a href="mailto:ugur.enes.ustundag@gmail.com">ugur.enes.ustundag@gmail.com</a>. A real person at Kruxgen reads every message.</p>
+<div class="links"><a href="./privacy/">Privacy Policy</a><a href="./terms/">Terms of Use</a><a href="./delete-account/">Delete your account</a><a href="mailto:ugur.enes.ustundag@gmail.com">Contact</a></div>
+</div>
+</section>
+
+<section class="cta" aria-labelledby="cta-h">
+<h2 id="cta-h">Drop your first piece and let the parade begin!</h2>
+<div class="dl"><a class="btn ios" href="https://apps.apple.com/app/id6842864179" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small>Download on the</small>App Store</span></a></div>
+<p class="later">Android version coming soon to Google Play</p>
+</section>
+
+</main>
+<footer><div class="wrap">© 2026 <a href="https://kruxgen.com/">Kruxgen</a>, an independent game studio from Türkiye · Block Parade: Puzzle Blast<br><a href="./privacy/">Privacy</a> · <a href="./terms/">Terms</a> · <a href="./delete-account/">Delete account</a></div></footer>
+</body>
+</html>

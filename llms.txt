@@ -1,11 +1,13 @@
 # Kruxgen
 
-> Kruxgen is an independent game studio from Türkiye. Its first game is Pixel Parade: Color Blast. Its second game, Block Parade: Puzzle Blast, is coming soon.
+> Kruxgen is an independent game studio from Türkiye. Its first game is Pixel Parade: Color Blast. Its second game, Block Parade: Puzzle Blast, is out now on the App Store (Android coming soon).
 
 ## Pages
 - [Kruxgen](https://kruxgen.com/): the studio and its games
 - [Pixel Parade: Color Blast](https://kruxgen.com/pixelparade/): Color sort puzzle: blast pixel art cubes and rebuild a 60-area theme park! Trailer, screenshots, description, what's new, facts and FAQ.
-- [Privacy Policy](https://kruxgen.com/pixelparade/privacy/), [Terms of Use](https://kruxgen.com/pixelparade/terms/), [Delete your account](https://kruxgen.com/pixelparade/delete-account/)
+- [Block Parade: Puzzle Blast](https://kruxgen.com/blockparade/): Cozy paper-craft block puzzle: fill rows and columns on an 8x8 board, chain combos, reveal pictures in Adventure and solve a Daily Puzzle. Screenshots, modes, features and FAQ.
+- Block Parade: [Privacy Policy](https://kruxgen.com/blockparade/privacy/), [Terms of Use](https://kruxgen.com/blockparade/terms/), [Delete your account](https://kruxgen.com/blockparade/delete-account/)
+- Pixel Parade: [Privacy Policy](https://kruxgen.com/pixelparade/privacy/), [Terms of Use](https://kruxgen.com/pixelparade/terms/), [Delete your account](https://kruxgen.com/pixelparade/delete-account/)
 - Longer plain-text facts: https://kruxgen.com/llms-full.txt
 
 ## Download Pixel Parade: Color Blast
@@ -25,3 +27,18 @@
 - Age rating: 4+ (App Store)
 - Internet connection required; cloud save; color-blind friendly symbols
 - Not affiliated with any other puzzle game or its makers
+
+## Download Block Parade: Puzzle Blast
+- App Store: https://apps.apple.com/app/id6842864179
+- Google Play: coming soon (com.kruxgen.blockparade)
+
+## Block Parade facts
+- Developer and publisher: Kruxgen (App Store developer name "Ugur Enes Ustundag", same studio)
+- Released: 10 December 2026 (App Store)
+- Price: free to play, with ads and optional in-app purchases (No Ads pack, boosters); every Adventure level can be won without boosters
+- Platforms: iPhone and iPad (iOS 15 or later); Android 8.0 or later coming soon
+- Modes: Classic (endless), Adventure (reveal pictures), Daily Puzzle; Weekly League; World and Country leaderboards
+- No timer; plays offline
+- Languages: English, Türkçe, Deutsch, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Polski, Bahasa Indonesia
+- Age rating: 4+ (App Store)
+- Contact: ugur.enes.ustundag@gmail.com
