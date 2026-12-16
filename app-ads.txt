@@ -22,6 +22,7 @@ bidmachine.io, 100, RESELLER
 vidazoo.com, 6ab4e4454da99de3c4d515c9, RESELLER, b6ada874b4d7d0b2
 # Moloco — yayıncı onayından sonra eklenecek
 # Unity Ads (Unity panelinin verdiği tam liste)
+undertone.com, 4325, RESELLER
 adwmg.com, 159512, RESELLER, c9688a22012618e7
 appads.in, 106246, RESELLER
 appnexus.com, 11826, RESELLER, f5ab79cb980f11d1
@@ -557,4 +558,3 @@ zmaticoo.com,5135224,RESELLER
 zmaticoo.com,5135302,RESELLER
 zoomd.com,88478941,RESELLER
 
-# Unity Ads / InMobi / BIGO: official lists only in logged-in dashboards; not compared (see report)
