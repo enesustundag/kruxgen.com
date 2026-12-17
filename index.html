@@ -83,14 +83,14 @@ h2{font:700 clamp(30px,3.8vw,44px)/1.15 var(--h);letter-spacing:-.01em;margin-bo
 .sec{padding:104px 0}
 .games{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .card{border:1px solid var(--line);border-radius:28px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
-.card>.art img{width:100%;aspect-ratio:1024/500;object-fit:cover}
+.card>.art img{width:100%;aspect-ratio:1024/500;object-fit:cover;object-position:center}
 .card .in{padding:26px 28px 30px;display:flex;gap:20px;flex:1}
 .card .ic{width:72px;height:72px;border-radius:18px;flex:none;box-shadow:0 6px 16px rgba(14,22,44,.12)}
 .card h3{font:700 25px/1.2 var(--h);margin-bottom:8px}
 .card p{color:var(--muted);margin-bottom:20px}
 .pill{display:inline-block;font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:6px 11px;border-radius:99px;background:#dcfce7;color:#15803d;margin-bottom:10px}
 .pill.s{background:#fef3c7;color:#b45309}
-.dl{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.card .in>div{display:flex;flex-direction:column;align-items:flex-start;flex:1;min-width:0}.card .in>div>.dl{margin-top:auto}.dl{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
 .store{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 16px 0 13px;border-radius:12px;background:#0e162c;color:#fff;font-weight:800;font-size:15px;line-height:1.1}
 .store small{display:block;font-weight:500;font-size:10.5px;opacity:.8;white-space:nowrap}
 .store svg{width:22px;height:22px;flex:none}
