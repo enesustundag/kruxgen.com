@@ -1137,3 +1137,7 @@ themediagrid.com,IRK975,RESELLER,35d5010d7789b49d
 sharethrough.com, 4782, RESELLER, d53b998a7bd4ecd2
 sharethrough.com, 5407, RESELLER, 060d053dcf45cbf3
 genieesspv.jp, s39, RESELLER
+
+# Yandex Advertising Network (Rusya yedeği, 2026-12-20)
+yandex.com, 338346647, DIRECT
+yango-ads.com, 338346647, DIRECT
