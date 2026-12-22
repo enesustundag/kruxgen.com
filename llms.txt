@@ -1,6 +1,6 @@
 # Kruxgen
 
-> Kruxgen is an independent game studio from Türkiye. Its first game is Pixel Parade: Color Blast. Its second game, Block Parade: Puzzle Blast, is out now on the App Store (Android coming soon).
+> Kruxgen is an independent game studio from Türkiye. Its first game is Pixel Parade: Color Blast. Its second game, Block Parade: Puzzle Blast, is out now on the App Store and Google Play.
 
 ## Pages
 - [Kruxgen](https://kruxgen.com/): the studio and its games
@@ -30,13 +30,13 @@
 
 ## Download Block Parade: Puzzle Blast
 - App Store: https://apps.apple.com/app/id6842864179
-- Google Play: coming soon (com.kruxgen.blockparade)
+- Google Play: https://play.google.com/store/apps/details?id=com.kruxgen.blockparade
 
 ## Block Parade facts
 - Developer and publisher: Kruxgen (App Store developer name "Ugur Enes Ustundag", same studio)
 - Released: 10 December 2026 (App Store)
 - Price: free to play, with ads and optional in-app purchases (No Ads pack, boosters); every Adventure level can be won without boosters
-- Platforms: iPhone and iPad (iOS 15 or later); Android 8.0 or later coming soon
+- Platforms: iPhone and iPad (iOS 15 or later); Android 8.0 or later
 - Modes: Classic (endless), Adventure (reveal pictures), Daily Puzzle; Weekly League; World and Country leaderboards
 - No timer; plays offline
 - Languages: English, Türkçe, Deutsch, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Polski, Bahasa Indonesia
