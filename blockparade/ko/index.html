@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>블록 퍼레이드: 블록 퍼즐 게임 · Kruxgen</title>
+<meta name="description" content="포근한 블록 퍼즐 게임! 줄을 지워 콤보 팡팡, 그림을 여는 어드벤처와 데일리 퍼즐까지">
+<link rel="canonical" href="https://kruxgen.com/blockparade/ko/">
+<link rel="alternate" hreflang="en" href="https://kruxgen.com/blockparade/">
+<link rel="alternate" hreflang="tr" href="https://kruxgen.com/blockparade/tr/">
+<link rel="alternate" hreflang="de" href="https://kruxgen.com/blockparade/de/">
+<link rel="alternate" hreflang="es" href="https://kruxgen.com/blockparade/es/">
+<link rel="alternate" hreflang="fr" href="https://kruxgen.com/blockparade/fr/">
+<link rel="alternate" hreflang="it" href="https://kruxgen.com/blockparade/it/">
+<link rel="alternate" hreflang="pt" href="https://kruxgen.com/blockparade/pt/">
+<link rel="alternate" hreflang="ru" href="https://kruxgen.com/blockparade/ru/">
+<link rel="alternate" hreflang="ja" href="https://kruxgen.com/blockparade/ja/">
+<link rel="alternate" hreflang="ko" href="https://kruxgen.com/blockparade/ko/">
+<link rel="alternate" hreflang="pl" href="https://kruxgen.com/blockparade/pl/">
+<link rel="alternate" hreflang="id" href="https://kruxgen.com/blockparade/id/">
+<link rel="alternate" hreflang="x-default" href="https://kruxgen.com/blockparade/">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#F4EBDC">
+<meta name="color-scheme" content="light">
+<meta name="apple-itunes-app" content="app-id=6842864179">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kruxgen">
+<meta property="og:title" content="블록 퍼레이드: 블록 퍼즐 게임">
+<meta property="og:description" content="포근한 블록 퍼즐 게임! 줄을 지워 콤보 팡팡, 그림을 여는 어드벤처와 데일리 퍼즐까지">
+<meta property="og:url" content="https://kruxgen.com/blockparade/ko/">
+<meta property="og:image" content="https://kruxgen.com/blockparade/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Block Parade 로고">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="ru_RU">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="블록 퍼레이드: 블록 퍼즐 게임">
+<meta name="twitter:description" content="포근한 블록 퍼즐 게임! 줄을 지워 콤보 팡팡, 그림을 여는 어드벤처와 데일리 퍼즐까지">
+<meta name="twitter:image" content="https://kruxgen.com/blockparade/img/og.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/blockparade/img/icon-180.png">
+<link rel="preload" href="/blockparade/fonts/nunito-black.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Nunito Black";src:url(/blockparade/fonts/nunito-black.woff2) format("woff2");font-weight:900;font-display:swap}
+:root{--paper:#F4EBDC;--card:#FFFAF1;--ink:#7A3A12;--text:#5B3A24;--muted:#8A6A52;--line:#E6D7C0;--accent:#D9822B;--accent-dk:#B8651A;--chip:#F7E3C8}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;
+background-image:radial-gradient(rgba(122,58,18,.035) 1px,transparent 1px);background-size:6px 6px}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--ink);text-underline-offset:3px}
+h1,h2,h3,.display{font-family:"Nunito Black",system-ui,sans-serif;font-weight:900;color:var(--ink);line-height:1.15;letter-spacing:.005em}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:54px}
+.bar .logo{height:22px;width:auto;display:block}
+.bar nav a{color:var(--muted);text-decoration:none;font-size:.92rem;margin-left:16px;font-weight:600}
+.hero{text-align:center;padding:18px 0 8px}
+.hero .brand{width:min(78vw,400px);margin:0 auto;filter:drop-shadow(0 8px 14px rgba(122,58,18,.16))}
+.hero h1{font-size:clamp(1.55rem,5.4vw,2.4rem);margin:14px 0 6px}
+.hero .tag{font-size:clamp(1.02rem,3.6vw,1.22rem);margin:0 auto;max-width:34em;color:var(--text)}
+.hero .meta{display:flex;align-items:center;justify-content:center;gap:10px;margin:14px 0 0;color:var(--muted);font-size:.95rem}
+.hero .meta img{width:44px;height:44px;border-radius:11px;box-shadow:0 3px 8px rgba(122,58,18,.2)}
+.hero .meta a{font-weight:700;text-decoration:none}
+.dl{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:8px 18px 8px 14px;border-radius:14px;text-decoration:none;font-weight:700;font-size:1.05rem;line-height:1.1;background:#1d130c;color:#fff}
+.btn svg{width:24px;height:24px;flex:0 0 auto}.btn small{display:block;font-size:.68rem;font-weight:500;opacity:.85}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:22px 4px 16px;scroll-snap-type:x mandatory;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.shots img{flex:0 0 auto;width:min(60vw,236px);aspect-ratio:9/16;border-radius:20px;scroll-snap-align:center;border:3px solid #fff;box-shadow:0 6px 16px rgba(122,58,18,.16);background:var(--card)}
+@media(min-width:1000px){.shots{justify-content:center;overflow:visible}.shots img{width:176px}}
+section{margin:34px 0 0}
+h2{font-size:clamp(1.35rem,4.6vw,1.75rem);margin:0 0 12px}
+h3{font-size:1.15rem;margin:0 0 6px}
+p{margin:0 0 .8em;overflow-wrap:anywhere}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px;box-shadow:0 2px 0 var(--line)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px}
+.steps li:before{content:counter(s);flex:0 0 34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--accent);color:#fff;font-family:"Nunito Black",system-ui,sans-serif;font-weight:900;box-shadow:inset 0 -3px 0 rgba(0,0,0,.14)}
+@media(min-width:760px){.steps{grid-template-columns:1fr 1fr}}
+.modes{display:grid;gap:14px}
+@media(min-width:760px){.modes{grid-template-columns:repeat(3,1fr)}}
+.mode{position:relative;padding-top:22px}
+.mode .chip{position:absolute;top:-1px;left:20px;transform:translateY(-50%);background:var(--ink);color:#fff;font-size:.74rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+.mode:nth-child(2) .chip{background:var(--accent-dk)}.mode:nth-child(3) .chip{background:#4E7A3A}
+.league{display:grid;gap:18px;align-items:center}
+@media(min-width:760px){.league{grid-template-columns:1.3fr 1fr}}
+.league img{width:min(100%,260px);margin:0 auto;border-radius:20px;border:3px solid #fff;box-shadow:0 6px 16px rgba(122,58,18,.16)}
+ul.ticks{list-style:none;margin:0;padding:0}
+ul.ticks li{position:relative;padding:5px 0 5px 28px}
+ul.ticks li:before{content:"";position:absolute;left:4px;top:12px;width:12px;height:12px;border-radius:3px;background:var(--accent);transform:rotate(45deg);box-shadow:inset -2px -2px 0 rgba(0,0,0,.12)}
+.feat{display:grid;gap:10px}
+@media(min-width:760px){.feat{grid-template-columns:1fr 1fr}}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:2px 18px;margin:8px 0}
+details summary{cursor:pointer;font-weight:700;color:var(--ink);padding:12px 0}
+details p{color:var(--text)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.links a{padding:9px 15px;border-radius:999px;background:var(--chip);text-decoration:none;font-weight:700;font-size:.93rem}
+.cta{text-align:center;margin-top:44px}
+footer{margin-top:44px;border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:.9rem;text-align:center}
+footer a{color:var(--muted)}
+ul.ticks.card{padding:12px 20px;gap:2px 22px}
+.modes{margin-top:22px;row-gap:24px}
+.steps li:last-child:nth-child(odd){grid-column:1/-1}
+h1,h2,.hero .tag{text-wrap:balance}
+.ads{margin-top:12px;color:var(--muted);font-size:.92rem}
+.other{display:flex;gap:16px;align-items:center;text-decoration:none;color:var(--text)}
+.other img{width:76px;height:76px;border-radius:18px;flex:0 0 auto}
+.other span{min-width:0}.other b{display:block;color:var(--ink);font-size:1.08rem}.other i{display:block;font-style:normal;font-weight:700;color:var(--ink);margin-top:4px}
+footer .lng{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 6px;margin:0 0 14px}
+footer .lng a{padding:6px 8px;text-decoration:none}footer .lng a[aria-current]{color:var(--ink);font-weight:700}
+:lang(ja){line-break:strict}:lang(ko){word-break:keep-all}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["VideoGame","MobileApplication"],"@id":"https://kruxgen.com/blockparade/#game","name":"블록 퍼레이드: 블록 퍼즐 게임","alternateName":["Block Parade","Block Parade: Puzzle Blast"],"url":"https://kruxgen.com/blockparade/ko/","mainEntityOfPage":"https://kruxgen.com/blockparade/ko/","description":"놓고, 지우고, 팡! 알록달록한 종이 블록을 8x8 보드에 착착 맞추는 포근한 블록 퍼즐 게임이에요. 가로줄이나 세로줄을 꽉 채우면 종이 꽃가루가 되어 팡 터져요. 한 번에 두 줄을 지우면 콤보, 계속 지우면 연속 보너스! 점수가 어디까지 올라갈까요? 짧은 휴식에 딱 맞는 차분한 두뇌 퍼즐 게임: 시간 제한 없음, 서두를 필요 없어요.","inLanguage":["en","tr","de","es","fr","it","pt","ru","ja","ko","pl","id"],"image":"https://kruxgen.com/blockparade/img/og.jpg","thumbnailUrl":"https://kruxgen.com/blockparade/img/icon-256.webp","screenshot":[{"@type":"ImageObject","url":"https://kruxgen.com/blockparade/img/ko/ss-1.webp","caption":"놓고, 지우고, 팡팡!"},{"@type":"ImageObject","url":"https://kruxgen.com/blockparade/img/ko/ss-2.webp","caption":"이길 때마다 그림이 열려요!"},{"@type":"ImageObject","url":"https://kruxgen.com/blockparade/img/ko/ss-3.webp","caption":"매일 새로운 퍼즐!"},{"@type":"ImageObject","url":"https://kruxgen.com/blockparade/img/ko/ss-4.webp","caption":"랭킹 꼭대기에 내 국기를!"},{"@type":"ImageObject","url":"https://kruxgen.com/blockparade/img/ko/ss-5.webp","caption":"시간 제한 없음. 어디서나 플레이!"}],"genre":["Puzzle","Block puzzle","Casual"],"gamePlatform":["iOS","iPadOS","Android"],"operatingSystem":"iOS 15 or later, Android 8.0 or later","applicationCategory":"GameApplication","applicationSubCategory":"Puzzle","playMode":"SinglePlayer","numberOfPlayers":{"@type":"QuantitativeValue","value":1},"isAccessibleForFree":true,"offers":[{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://apps.apple.com/app/id6842864179"},{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://play.google.com/store/apps/details?id=com.kruxgen.blockparade"}],"installUrl":["https://apps.apple.com/app/id6842864179","https://play.google.com/store/apps/details?id=com.kruxgen.blockparade"],"sameAs":["https://apps.apple.com/app/id6842864179","https://play.google.com/store/apps/details?id=com.kruxgen.blockparade"],"author":{"@id":"https://kruxgen.com/#org"},"publisher":{"@id":"https://kruxgen.com/#org"},"creator":{"@id":"https://kruxgen.com/#org"}},{"@type":"WebPage","@id":"https://kruxgen.com/blockparade/ko/#page","url":"https://kruxgen.com/blockparade/ko/","name":"블록 퍼레이드: 블록 퍼즐 게임 · Kruxgen","description":"포근한 블록 퍼즐 게임! 줄을 지워 콤보 팡팡, 그림을 여는 어드벤처와 데일리 퍼즐까지","inLanguage":"ko","isPartOf":{"@id":"https://kruxgen.com/#site"},"about":{"@id":"https://kruxgen.com/blockparade/#game"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kruxgen","item":"https://kruxgen.com/ko/"},{"@type":"ListItem","position":2,"name":"블록 퍼레이드: 블록 퍼즐 게임","item":"https://kruxgen.com/blockparade/ko/"}]},{"@type":"FAQPage","@id":"https://kruxgen.com/blockparade/ko/#faq","inLanguage":"ko","mainEntity":[{"@type":"Question","name":"블록 퍼레이드는 무료인가요?","acceptedAnswer":{"@type":"Answer","text":"네, 무료로 플레이할 수 있어요. 광고와 선택형 인앱 구매가 포함되어 있습니다."}},{"@type":"Question","name":"오프라인으로 플레이할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 게임 전체를 인터넷 없이 즐길 수 있어요. 랭킹, 주간 리그, 광고는 다시 연결되면 알아서 업데이트돼요."}},{"@type":"Question","name":"시간 제한이 있나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 시간 제한도 없고 서두를 필요도 없어요. 한 수 한 수 마음껏 생각하세요."}},{"@type":"Question","name":"어드벤처 레벨을 깨려면 부스터가 필요한가요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 어드벤처 레벨은 모두 부스터 없이 깰 수 있어요. 폭탄, 줄 지우기, 조각 교체는 원할 때 도와주는 부스터예요."}},{"@type":"Question","name":"어떤 기기와 언어를 지원하나요?","acceptedAnswer":{"@type":"Answer","text":"iPhone과 iPad(iOS 15 이상), Android 휴대전화와 태블릿(Android 8.0 이상)에서 플레이할 수 있어요. 12개 언어를 지원해요: English, Türkçe, Deutsch, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Polski, Bahasa Indonesia."}},{"@type":"Question","name":"개발자에게 어떻게 연락하나요?","acceptedAnswer":{"@type":"Answer","text":"ugur.enes.ustundag@gmail.com로 메일을 보내 주세요. 모든 메시지는 Kruxgen의 실제 사람이 읽어요."}}]}]}</script>
+</head>
+<body>
+<header class="bar"><div class="wrap"><a class="home" href="https://kruxgen.com/ko/" aria-label="Kruxgen"><svg class="logo" role="img" aria-label="Kruxgen" xmlns="http://www.w3.org/2000/svg" viewBox="40.00 28.00 1301.53 316.00">
+<title>kruxgen</title>
+<defs><linearGradient id="g-logo" gradientUnits="userSpaceOnUse" x1="40.00" y1="0" x2="1341.53" y2="0"><stop offset="0.00" stop-color="#245cff"/><stop offset="0.38" stop-color="#10b2f6"/><stop offset="0.66" stop-color="#12d6c4"/><stop offset="1.00" stop-color="#34e47a"/></linearGradient></defs>
+<g fill="none" stroke="url(#g-logo)" stroke-width="48" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M64.00 52.00 L64.00 240.00"/>
+  <path d="M166.00 110.00 L72.00 198.00"/>
+  <path d="M126.52 146.96 L206.53 240.00"/>
+  <path d="M284.53 240.00 L284.53 160.00 A50.00 50.00 0 0 1 334.53 110.00"/>
+  <path d="M412.53 110.00 L412.53 185.00 A55.00 55.00 0 0 0 467.53 240.00 A55.00 55.00 0 0 0 522.53 185.00"/>
+  <path d="M522.53 110.00 L522.53 240.00"/>
+  <path d="M724.03 110.00 L600.53 240.00"/>
+  <path d="M600.53 110.00 L774.90 293.54 A85.00 85.00 0 0 0 921.53 235.00 L921.53 110.00"/>
+  <path d="M921.53 175.00 A65.00 65.00 0 0 1 824.03 231.29 A65.00 65.00 0 0 1 824.03 118.71 A65.00 65.00 0 0 1 921.53 175.00"/>
+  <path d="M999.53 175.00 L1129.53 175.00 A65.00 65.00 0 0 0 1010.64 138.65 A65.00 65.00 0 0 0 1088.88 235.27"/>
+  <path d="M1207.53 110.00 L1207.53 240.00"/>
+  <path d="M1207.53 165.00 A55.00 55.00 0 0 1 1262.53 110.00 A55.00 55.00 0 0 1 1317.53 165.00 L1317.53 240.00"/>
+</g>
+</svg>
+</a><nav><a href="#modes">모드</a><a href="#support">지원</a></nav></div></header>
+<main class="wrap">
+
+<section class="hero" aria-labelledby="title">
+<img class="brand" src="/blockparade/img/logo.webp" width="640" height="281" alt="Block Parade 로고" fetchpriority="high">
+<h1 id="title">블록 퍼레이드: 블록 퍼즐 게임</h1>
+<p class="tag">놓고, 지우고, 팡! 알록달록한 종이 블록을 8x8 보드에 착착 맞추는 포근한 블록 퍼즐 게임이에요. 가로줄이나 세로줄을 꽉 채우면 종이 꽃가루가 되어 팡 터져요.</p>
+<p class="meta"><img src="/blockparade/img/icon-256.webp" width="256" height="256" alt="Block Parade 앱 아이콘"><span><a href="https://kruxgen.com/ko/">Kruxgen</a>의 블록 퍼즐</span></p>
+<div class="dl"><a class="btn ios" href="https://apps.apple.com/app/id6842864179" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small>다운로드하기</small>App Store</span></a><a class="btn play" href="https://play.google.com/store/apps/details?id=com.kruxgen.blockparade" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#fbbc04" d="m17 8.3-3.6 3.7L17 15.7l4.1-2.3c1.2-.7 1.2-1.9 0-2.6z"/><path fill="#4285f4" d="M13.4 12 3.6 22.2c.4.2.9.2 1.5-.1L17 15.7z"/><path fill="#ea4335" d="M13.4 12 17 8.3 5.1 1.9c-.6-.3-1.1-.3-1.5-.1z"/></svg><span><small>다운로드하기</small>Google Play</span></a></div>
+</section>
+
+<div class="shots" role="region" aria-label="스크린샷" tabindex="0">
+<img src="/blockparade/img/ko/ss-1.webp" width="540" height="960" alt="놓고, 지우고, 팡팡!">
+<img src="/blockparade/img/ko/ss-2.webp" width="540" height="960" loading="lazy" alt="이길 때마다 그림이 열려요!">
+<img src="/blockparade/img/ko/ss-3.webp" width="540" height="960" loading="lazy" alt="매일 새로운 퍼즐!">
+<img src="/blockparade/img/ko/ss-4.webp" width="540" height="960" loading="lazy" alt="랭킹 꼭대기에 내 국기를!">
+<img src="/blockparade/img/ko/ss-5.webp" width="540" height="960" loading="lazy" alt="시간 제한 없음. 어디서나 플레이!">
+</div>
+
+<section id="how" aria-labelledby="how-h">
+<h2 id="how-h">플레이 방법</h2>
+<p>한 번에 두 줄을 지우면 콤보, 계속 지우면 연속 보너스! 점수가 어디까지 올라갈까요? 짧은 휴식에 딱 맞는 차분한 두뇌 퍼즐 게임: 시간 제한 없음, 서두를 필요 없어요.</p>
+<ol class="steps">
+<li><span>조각을 보드로 끌어다 놓아요. 세 개를 다 놓으면 새 조각 세 개가 와요</span></li>
+<li><span>가로줄이나 세로줄을 꽉 채우면 지워져요</span></li>
+<li><span>한 번에 여러 줄을 지우면 콤보</span></li>
+<li><span>계속 지우면 연속 보너스가 쑥쑥 커져요</span></li>
+<li><span>보드를 몽땅 비우면 올 클리어 큰 보너스</span></li>
+</ol>
+</section>
+
+<section id="modes" aria-labelledby="modes-h">
+<h2 id="modes-h">세 가지 모드</h2>
+<div class="modes">
+<article class="card mode"><span class="chip">무한</span><h3>클래식</h3><p>끝없이 이어지는 최고 기록 도전. 미리 생각하고, 빈칸을 남겨 두고, 최고 기록을 노려 보세요.</p></article>
+<article class="card mode"><span class="chip">그림 열기</span><h3>어드벤처</h3><p>이길 때마다 숨겨진 그림이 한 조각씩 열리는 블록 퍼즐 모험. 보석을 모으고 점수 목표를 달성하고, 어려운 레벨에 도전하면 코인을 더 받아요.</p></article>
+<article class="card mode"><span class="chip">매일</span><h3>데일리 퍼즐</h3><p>매일 새로운 두뇌 퍼즐, 모두에게 똑같은 보드. 풀면 달력에 별이 생기고, 별을 모으면 이달의 트로피를 받아요.</p></article>
+</div>
+</section>
+
+<section id="league" aria-labelledby="league-h">
+<div class="card league">
+<div>
+<h2 id="league-h">주간 리그</h2>
+<p>그룹에서 순위를 올리고 승급해요</p>
+<ul class="ticks">
+<li>전 세계 랭킹과 국가 랭킹: 한국과 전 세계에서 내 순위를 확인해요</li>
+<li>오늘, 이번 주, 이번 달, 전체 기록</li>
+<li>국가와 아바타를 고르면 이름 옆에 국기가 보여요</li>
+<li>업적과 통계로 지나온 길을 돌아봐요</li>
+</ul>
+</div>
+<img src="/blockparade/img/ko/ss-4.webp" width="540" height="960" loading="lazy" alt="랭킹 꼭대기에 내 국기를!">
+</div>
+</section>
+
+<section id="features" aria-labelledby="feat-h">
+<h2 id="feat-h">기분 좋은 손맛</h2>
+<ul class="ticks feat card">
+<li>조각은 부드럽게 착 붙고, 줄은 꽃가루로 팡</li>
+<li>눈이 편안한 차분한 종이 공예 스타일</li>
+<li>공정한 조각: 모두에게 같은 규칙, 매 게임 같은 규칙</li>
+<li>어드벤처용 든든한 부스터: 폭탄, 줄 지우기, 조각 교체</li>
+<li>어드벤처 레벨은 모두 부스터 없이 깰 수 있어요</li>
+<li>오프라인 플레이 가능, 연결되면 랭킹이 알아서 업데이트돼요</li>
+<li>12개 언어 지원</li>
+</ul>
+<p class="ads">광고와 선택형 인앱 구매가 포함되어 있습니다.</p>
+</section>
+
+<section id="faq" aria-labelledby="faq-h">
+<h2 id="faq-h">자주 묻는 질문</h2>
+<details><summary>블록 퍼레이드는 무료인가요?</summary><p>네, 무료로 플레이할 수 있어요. 광고와 선택형 인앱 구매가 포함되어 있습니다.</p></details>
+<details><summary>오프라인으로 플레이할 수 있나요?</summary><p>네. 게임 전체를 인터넷 없이 즐길 수 있어요. 랭킹, 주간 리그, 광고는 다시 연결되면 알아서 업데이트돼요.</p></details>
+<details><summary>시간 제한이 있나요?</summary><p>아니요. 시간 제한도 없고 서두를 필요도 없어요. 한 수 한 수 마음껏 생각하세요.</p></details>
+<details><summary>어드벤처 레벨을 깨려면 부스터가 필요한가요?</summary><p>아니요. 어드벤처 레벨은 모두 부스터 없이 깰 수 있어요. 폭탄, 줄 지우기, 조각 교체는 원할 때 도와주는 부스터예요.</p></details>
+<details><summary>어떤 기기와 언어를 지원하나요?</summary><p>iPhone과 iPad(iOS 15 이상), Android 휴대전화와 태블릿(Android 8.0 이상)에서 플레이할 수 있어요. 12개 언어를 지원해요: English, Türkçe, Deutsch, Español, Français, Italiano, Português, Русский, 日本語, 한국어, Polski, Bahasa Indonesia.</p></details>
+<details><summary>개발자에게 어떻게 연락하나요?</summary><p>ugur.enes.ustundag@gmail.com로 메일을 보내 주세요. 모든 메시지는 Kruxgen의 실제 사람이 읽어요.</p></details>
+</section>
+
+<section id="support" aria-labelledby="support-h">
+<h2 id="support-h">도움말 및 지원</h2>
+<div class="card">
+<p>보드에서 막혔거나, 버그를 발견했거나, 좋은 아이디어가 있나요? <a href="mailto:ugur.enes.ustundag@gmail.com">ugur.enes.ustundag@gmail.com</a>로 메일을 보내 주세요. 모든 메시지는 Kruxgen의 실제 사람이 읽어요.</p>
+<div class="links"><a href="/blockparade/privacy/">개인정보 처리방침</a><a href="/blockparade/terms/">이용약관</a><a href="/blockparade/delete-account/">계정 삭제</a><a href="mailto:ugur.enes.ustundag@gmail.com">문의하기</a></div>
+</div>
+</section>
+
+<section id="more" aria-labelledby="more-h">
+<h2 id="more-h">Kruxgen의 다른 게임</h2>
+<a class="card other" href="/pixelparade/ko/"><img src="/pixelparade/img/icon-180.png" width="180" height="180" loading="lazy" alt=""><span><b>픽셀 퍼레이드: 컬러 블라스트</b>컬러 정렬 퍼즐! 픽셀 아트를 깨부수고 60개 구역의 놀이공원을 되살려요<i>게임 보기 →</i></span></a>
+</section>
+
+<section class="cta" aria-labelledby="cta-h">
+<h2 id="cta-h">첫 조각을 놓고 퍼레이드를 시작해 보세요!</h2>
+<div class="dl"><a class="btn ios" href="https://apps.apple.com/app/id6842864179" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><small>다운로드하기</small>App Store</span></a><a class="btn play" href="https://play.google.com/store/apps/details?id=com.kruxgen.blockparade" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#fbbc04" d="m17 8.3-3.6 3.7L17 15.7l4.1-2.3c1.2-.7 1.2-1.9 0-2.6z"/><path fill="#4285f4" d="M13.4 12 3.6 22.2c.4.2.9.2 1.5-.1L17 15.7z"/><path fill="#ea4335" d="M13.4 12 17 8.3 5.1 1.9c-.6-.3-1.1-.3-1.5-.1z"/></svg><span><small>다운로드하기</small>Google Play</span></a></div>
+</section>
+
+</main>
+<footer><div class="wrap"><nav class="lng" aria-label="언어"><a href="https://kruxgen.com/blockparade/" hreflang="en" lang="en">English</a><a href="https://kruxgen.com/blockparade/tr/" hreflang="tr" lang="tr">Türkçe</a><a href="https://kruxgen.com/blockparade/de/" hreflang="de" lang="de">Deutsch</a><a href="https://kruxgen.com/blockparade/es/" hreflang="es" lang="es">Español</a><a href="https://kruxgen.com/blockparade/fr/" hreflang="fr" lang="fr">Français</a><a href="https://kruxgen.com/blockparade/it/" hreflang="it" lang="it">Italiano</a><a href="https://kruxgen.com/blockparade/pt/" hreflang="pt" lang="pt">Português</a><a href="https://kruxgen.com/blockparade/ru/" hreflang="ru" lang="ru">Русский</a><a href="https://kruxgen.com/blockparade/ja/" hreflang="ja" lang="ja">日本語</a><a href="https://kruxgen.com/blockparade/ko/" hreflang="ko" lang="ko" aria-current="page">한국어</a><a href="https://kruxgen.com/blockparade/pl/" hreflang="pl" lang="pl">Polski</a><a href="https://kruxgen.com/blockparade/id/" hreflang="id" lang="id">Bahasa Indonesia</a></nav>© 2026 <a href="https://kruxgen.com/ko/">Kruxgen</a>, 튀르키예의 모바일 게임 스튜디오 · Block Parade<br><a href="/blockparade/privacy/">개인정보 처리방침</a> · <a href="/blockparade/terms/">이용약관</a> · <a href="/blockparade/delete-account/">계정 삭제</a></div></footer>
+</body>
+</html>
