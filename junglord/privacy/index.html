@@ -24,47 +24,48 @@
 <p class="muted"><a href="https://kruxgen.com/">&larr; Kruxgen</a></p>
 
 <h1>Privacy Policy</h1>
-<p><strong>Junglord</strong> (the "Game") for Android<br>
+<p><strong>Junglord</strong> (the "Game") for Android and iOS<br>
 Developer: Kruxgen ("we", "us")<br>
-<span class="muted">Last updated: December 17, 2026</span></p>
-
-<p>This policy explains what information the Game collects, why, and how you can ask us to delete it.</p>
-
+<span class="muted">Last updated: December 24, 2026</span></p>
+<p>This policy explains what information the Game collects, why, and how you can delete it.</p>
 <h2>1. Summary</h2>
 <ul>
   <li>We do not ask for your real name, email address, phone number, contacts, photos, files or location.</li>
-  <li>The Game creates a random player ID and a guest account on our own game server so you can play Arena matches with other players and raid other villages. No sign-up is needed.</li>
-  <li>The Game currently shows no ads, offers no purchases and contains no analytics or advertising SDKs.</li>
-  <li>We do not sell or share your personal information.</li>
-  <li>You can ask us to delete your account and data at any time (see <a href="#delete">section 5</a>).</li>
+  <li>The Game creates a guest account on our own game server so you can play Arena matches with other players and keep your progress. No sign-up is needed.</li>
+  <li>The Game currently shows no ads and offers no purchases.</li>
+  <li>Test reports and Google Firebase (Android only) are off until you turn them on in Settings.</li>
+  <li>We do not sell your personal information.</li>
+  <li>You can delete your account in the Game (Settings &rarr; Delete account) or by email (see <a href="#delete">section 6</a>).</li>
 </ul>
-
 <h2>2. Information stored on your device</h2>
-<p>Your village, army, resources, settings and progress are stored on your device. Deleting the Game removes them from your device.</p>
-
+<p>Your fighters, resources, settings and progress are stored on your device.</p>
 <h2>3. Our game server</h2>
-<p>The Game connects to our own game server at <code>nakama.struklabs.com</code>, which runs the open-source Nakama game server software on cloud infrastructure we rent. Traffic to the server passes through Cloudflare. The server stores:</p>
+<p>The Game connects to our own server at <code>nakama.struklabs.com</code>, which runs the open-source Nakama game server software on cloud infrastructure we rent in the European Union (Frankfurt). Traffic passes through Cloudflare, our network provider. The server stores:</p>
 <ul>
-  <li><strong>Account:</strong> a random player ID created by the Game (not your device's hardware ID or advertising ID).</li>
-  <li><strong>Display name:</strong> an automatically generated player name (for example "Kral1234"). It is shown to other players in Arena matches and raids.</li>
-  <li><strong>Village layout:</strong> a copy of your village layout and army level, so other players can raid it, and the results of raids on your village (who raided, when, damage and stolen resources).</li>
-  <li><strong>Arena matches:</strong> the match you joined, your chosen squad and your result, kept only as long as needed to run the match and fight cheating.</li>
+  <li><strong>Account:</strong> a random player ID and a second key that lets you get your progress back after reinstalling the Game. The second key is a one-way hash made on your device: on Android from the Android ID, on iOS from a random value the Game keeps in the Keychain. The original value is never sent to us.</li>
+  <li><strong>Progress:</strong> your player name, fighters, resources, trophies, rewards and season progress.</li>
+  <li><strong>Arena matches:</strong> your player name, team and result, used to run the match. Other players in the match see your name and team.</li>
 </ul>
-<p>Like any internet service, the server and Cloudflare receive your IP address when the Game connects. It is used only to deliver the connection and protect the service.</p>
-
-<h2>4. Children</h2>
+<p>Like any internet service, the server and Cloudflare receive your IP address when the Game connects. It is used only to deliver the connection and protect the service. The Game also downloads updated game content from <code>assets.struklabs.com</code>.</p>
+<h2>4. Optional test reports</h2>
+<p>If you turn on <strong>Test report</strong> in Settings, the Game sends us a random support code, the Game version, match results, performance figures, error types and the steps taken in the Game. It does not include your player name. You can stop and delete the report from the same screen.</p>
+<p>On Android, turning it on also starts these Google services; turning it off stops them:</p>
+<table>
+  <tr><th>Service</th><th>What it processes</th><th>Why</th></tr>
+  <tr><td>Google Analytics for Firebase</td><td>App instance ID, gameplay events, device and app information, approximate region derived from the IP address, and the advertising ID where available</td><td>Understand how the Game is played</td></tr>
+  <tr><td>Firebase Crashlytics</td><td>Crash reports, device model, operating system, Game version, installation ID and the support code</td><td>Find and fix crashes</td></tr>
+</table>
+<p>See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The iOS version does not contain Firebase.</p>
+<h2>5. Children</h2>
 <p>The Game is not directed at children under 13. We do not knowingly collect personal information from children.</p>
-
-<h2 id="delete">5. Deleting your data</h2>
-<p>To delete your account and all server data, follow the steps at <a href="https://kruxgen.com/junglord/delete-account/">kruxgen.com/junglord/delete-account</a> or email us. We delete the account, display name, village copy and raid history within 30 days. Data on your device is removed when you uninstall the Game.</p>
-
-<h2>6. Security and storage</h2>
-<p>Connections to our server are encrypted (HTTPS). The server is hosted in the European Union (Frankfurt). We keep your data only while your account exists.</p>
-
-<h2>7. Changes</h2>
-<p>If we add new services (for example ads, purchases or analytics), we will update this policy before the version that uses them is released.</p>
-
-<h2>8. Contact</h2>
+<h2 id="delete">6. Deleting your data and your rights</h2>
+<p>Use <strong>Settings &rarr; Delete account</strong> in the Game, or follow the steps at <a href="https://kruxgen.com/junglord/delete-account/">kruxgen.com/junglord/delete-account</a>. Deleting in the Game removes your server data straight away; requests by email are completed within 30 days. Backup copies are overwritten within about a month. Depending on where you live, you may also have the right to see, correct or receive a copy of your data, or to complain to your data protection authority. Write to us and we will help.</p>
+<h2>7. Security and storage</h2>
+<p>Connections to our server are encrypted. We keep your data while your account exists.</p>
+<h2>8. Changes</h2>
+<p>If we add new services (for example ads, purchases, Google Play Games or Game Center), we will update this policy before the version that uses them is released.</p>
+<h2>9. Contact</h2>
 <p>Kruxgen, &#304;zmir, T&uuml;rkiye &middot; <a href="mailto:ugur.enes.ustundag@gmail.com">ugur.enes.ustundag@gmail.com</a></p>
+<p>See also: <a href="/junglord/terms/">Terms of Use</a> &middot; <a href="/junglord/delete-account/">Delete your account</a></p>
 </body>
 </html>
